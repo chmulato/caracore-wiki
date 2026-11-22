@@ -20,7 +20,7 @@ function initWikiSearch() {
         },
         {
             title: 'CaraCore PDV Java (linha madura)',
-            description: 'PDV maduro no navegador: cadastro de produtos, venda e operação local. Sem PIX integrado e sem NF-e/NFC-e no Free.',
+            description: 'Frente de caixa Local-First: cadastro de produtos, venda e operação na máquina da loja, mesmo sem internet. Sem PIX integrado e sem NF-e/NFC-e na v4.0.0 — no Free e no Pro.',
             url: 'projeto-pdv.html#java',
             tags: ['pdv', 'ponto de venda', 'varejo', 'quarkus', 'sqlite', 'navegador', 'pme', 'java'],
             category: 'projeto'
