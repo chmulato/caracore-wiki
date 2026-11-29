@@ -180,6 +180,13 @@ function initWikiSearch() {
             category: 'projeto'
         },
         {
+            title: 'CaraCore Eco',
+            description: 'Tempo de ocupação por mesa, comanda ou credencial — app Android em construção, vitrine eco.caracore.com.br, sem pacote publicado',
+            url: 'projeto-eco.html',
+            tags: ['eco', 'caracore eco', 'ocupação', 'tempo', 'mesa', 'comanda', 'android', 'sqlite', 'tcc'],
+            category: 'projeto'
+        },
+        {
             title: 'Mapa do ecossistema (Eco Mundo)',
             description: 'Como a Cara Core se organiza: empresa, produto, oficina e loja. Núcleo PDV, CSO, Hub e Ink Agenda. Eco Mundo é só o apelido interno.',
             url: 'ecosistema.html',

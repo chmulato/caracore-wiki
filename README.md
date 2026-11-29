@@ -6,11 +6,11 @@ O Wiki da Cara Core Informática foi criado como um guia completo para **estagi�
 
 ### Objetivo Principal
 
-Fornecer explicações **claras e acessíveis** sobre o que a Cara Core entrega. Os **três produtos-chave** são **PDV** (caixa desktop Java + Rust), **CSO** (Frotas no ar + Transportes 2028) e **Hub** (encomendas; GA Windows 06/Abr/2027). O restante do portfólio (Ink, OIDC, Seed, Circuito, Área 51, RU, Helianto, MKT) está documentado sem competir com esse núcleo. O Wiki está alinhado ao **mapa do ecossistema** (apelido interno: Eco Mundo — matriz → produtos → oficinas → lojas em [ecosistema.html](https://wiki.caracore.com.br/ecosistema.html)); todas as páginas da wiki incluem o link **Mapa** na navegação.
+Fornecer explicações **claras e acessíveis** sobre o que a Cara Core entrega. Os **quatro produtos-chave** são **PDV** (caixa no computador da loja), **CSO** (gestão de frotas no ar + Transportes com alvo em 2028), **Hub** (encomendas de marketplace em ponto de retirada; GA Windows 06/Abr/2027) e **Ink Agenda** (agenda, clientes e financeiro de hora marcada; Desktop v2.2.1). O restante do portfólio (PDV Rust, Minerador, Reino OIDC, Seed, Circuito, Área 51, RU/BioReator, Helianto, MKT, Gaspar e Eco) está documentado sem competir com esse núcleo. O Wiki está alinhado ao **mapa do ecossistema** (apelido interno: Eco Mundo — matriz → produtos → oficinas → lojas em [docs/ecosistema.html](docs/ecosistema.html)); o link **Mapa** está na navegação de 57 das 69 páginas publicadas.
 
 ## Projetos Documentados
 
-1. **CaraCore PDV Desktop (Java · Quarkus)** — Canal atual **v4.0.0**, lançada em 08/11/2026 para Windows 10/11 x64 (launcher no Edge, banco local, migração da linha 3.2.x no primeiro acesso); release publicada em 06/11/2026 com ZIP portátil assinado por duas chaves Ed25519 e SHA-256 publicado. A **v3.2.12-free** é a versão anterior multi-plataforma (Windows · Linux · macOS, venda no navegador), com manutenção encerrada em 08/11/2026 e pacotes ainda disponíveis. A **v4.0.0-candidata de 31/10/2026**, a **rc6** e a **rc5** ficam no histórico. SCA do pacote é OSV de 06/11/2026 (NVD não medido). Free sem PIX integrado e sem emissão de NF-e/NFC-e. PIX integrado e recursos fiscais permanecem no Premium.
+1. **CaraCore PDV Desktop (Java · Quarkus)** — Canal atual **v4.0.0**, lançada em 08/11/2026 para Windows 10/11 x64 (launcher no Edge, banco local, migração da linha 3.2.x no primeiro acesso); release publicada em 06/11/2026 com ZIP portátil assinado por duas chaves Ed25519 e SHA-256 publicado. A **v3.2.12-free** é a versão anterior multi-plataforma (Windows · Linux · macOS, venda no navegador), com manutenção encerrada em 08/11/2026 e pacotes ainda disponíveis. A **v4.0.0-candidata de 31/10/2026**, a **rc6** e a **rc5** ficam no histórico. SCA do pacote é OSV de 06/11/2026 (NVD não medido). Na v4.0.0, nem o Free nem o Premium emitem nota nem fazem PIX pelo sistema — o PIX é feito pela maquininha do banco, fora do PDV. PIX integrado (Mercado Pago) e NFC-e sob demanda (TecnoSpeed PlugNotas) são módulos do **Plano Pro na v4.1.0**, com meta em 24/03/2027; NF-e e NFS-e não estão no escopo planejado.
 2. **CaraCore PDV (Rust + Tauri 2)** — Linha desktop piloto Windows, instaladores pt-BR, release **v0.1.4**; download na loja pdv-rust.caracore.com.br (artefatos no GitHub, tag v0.1.4); coexiste com o PDV Desktop Java (não substitui)
 3. **Ink Agenda** — Gestão para tatuagem, odontologia e beleza; Desktop Windows e Linux **v2.2.1** (04/Nov/2026), metamórfico com três perfis, equipe com papéis e mensageria WhatsApp/Telegram; próxima atualização **Desktop 2.3.0, planejada para 29/01/2027**; PWA em roadmap (**não antes de 2028**; macOS, Android; sem DMG)
 4. **chmulatoETE Minerador 4.0** — Simulador ETE/hidrometalurgia para **Ensino Médio** e mineração (upgrade Ouro 4.0 R$ 29,90)
@@ -23,59 +23,70 @@ Fornecer explicações **claras e acessíveis** sobre o que a Cara Core entrega.
 11. **CaraCore CSO** — Duas aplicações, uma solução: Frotas Web disponível em cso.caracore.com.br, sem GPS hoje; Transportes Desktop + Virtual Tracker integrado em desenvolvimento, com alvo conjunto em **08/11/2028**, sujeito à prova móvel, capacidade e homologação. Não é terceiro produto. Frotas encaminhará conteúdo cifrado sem ler ou persistir trajetos; mapa, histórico e chave privada somente no desktop, sem fila offline. A loja cso-transp.caracore.com.br apresenta a proposta sem contratação antecipada. Planejamento: 10 sprints locais estimadas + 21 tarefas INT em 6 etapas (0/21); total de sprints a fechar em INT-03. Alinhamento: [hub CSO](docs/projeto-cso.html). Atualização local de copy não confirma deploy.
 12. **BioReator 4.0** — Estação de bioinsumos (loja ru.caracore.com.br; Community 1.1.1 publicada em 13/Out/2026; Premium em 18/Jun/2027, sem preço e sem PIX)
 13. **Cara Core MKT** — Vitrine gratuita e Sala Cara Core (mkt.caracore.com.br · tools.caracore.com.br/sala/); não vendemos
+14. **CaraCore Eco** — Mede quanto tempo cada mesa, comanda ou credencial fica ocupada; app **Android** com SQLite no aparelho, vitrine em eco.caracore.com.br e **ainda sem pacote publicado** (não há aplicativo para instalar nem data de lançamento anunciada). Ficha: [docs/projeto-eco.html](docs/projeto-eco.html). O nome do produto não se confunde com «Eco Mundo», o apelido interno do mapa do ecossistema.
+15. **Gaspar (mascote do PDV)** — Leva o recado do caixa ao celular da loja, no chip e no plano que a loja já tem, sem mensalidade por SMS; guia em [docs/gaspar/](docs/gaspar/) — cinco páginas: visão geral, instalação, SMS pelo celular, privacidade e BlackBox.
 
 ## Design Responsivo
 
-O Wiki foi desenvolvido com foco em **responsividade total**:
+Os pontos de ruptura estão em `docs/assets/css/wiki-responsive.css` (com reforços em `wiki.css`):
 
-- **Desktop** - Layout com sidebar fixa
-- **Tablet** - Menu colapsável, conteúdo adaptado
-- **Celular** - Interface otimizada para touch
-- **Celular pequeno** - Layout minimalista
+- **Desktop** — a partir de 1025 px: grades de 3 e 4 colunas (`:365`, `:373`) e a barra de navegação presa ao topo ao rolar (`wiki.css:113`)
+- **Tablet** — 768 a 1024 px: margens menores e navegação compacta (`:174`, `:235`)
+- **Celular** — até 767 px: coluna única e menu fechado no botão de navegação (`wiki.js:52`)
+- **Celular pequeno** — até 480 px (`:760`) e até 360 px (`:801`), com as laterais do conteúdo caindo para 12 px e 8 px
+- **Alvo de toque** — 44 px (`--wiki-touch`, `:15`) em tela de ponteiro grosseiro ou abaixo de 1025 px (`:681`)
 
 ## Tecnologias Utilizadas
 
-- **HTML5** - Estrutura semântica
-- **CSS3** - Estilos responsivos com variáveis CSS
-- **JavaScript** - Interatividade e navegação
-- **Bootstrap 5.3.3** - Framework CSS (arquivos em `docs/assets/vendor/`, sem CDN externa)
-- **Bootstrap Icons** - Iconografia consistente (mesmo pacote local)
+- **HTML5** — estrutura semântica, uma página por assunto
+- **CSS3** — variáveis próprias e camadas em `docs/assets/css/` (`wiki.css`, `wiki-responsive.css` e um arquivo por produto)
+- **JavaScript** — vanilla, em `docs/assets/js/` (`wiki.js`, `wiki-search.js`, `theme-toggle.js`, `analytics.js`, `wiki-mermaid.js`)
+- **Bootstrap 5.3.3** — `docs/assets/vendor/bootstrap/`, sem CDN externa
+- **Bootstrap Icons** — `docs/assets/vendor/bootstrap-icons/`, usado em 53 das 69 páginas; **Font Awesome** subsetado aparece só em 4
+- **Inter** — self-hosted em `docs/assets/fonts/` (`inter-latin.woff2` e `inter-latin-ext.woff2`)
+- **Tailwind** — só o CSS compilado em `docs/assets/vendor/tailwind.css`, carregado por 4 páginas
+
+Nenhuma dessas bibliotecas vem de servidor externo: o portal funciona offline a partir do próprio domínio.
 
 ## Estrutura de Arquivos
 
 ```text
-wiki/
-├── index.html              # Página principal
-├── guia-estagiario.html    # Guia para novos estagiários
-├── assets/
-│   ├── wiki.css            # Estilos responsivos principais
-│   └── wiki.js             # JavaScript para interatividade
-└── [outras páginas...]     # Páginas específicas de projetos
+caracore-wiki/
+├── README.md
+├── docs/                       # raiz publicada: é o que o wiki.caracore.com.br serve
+│   ├── index.html              # página principal
+│   ├── guia-estagiario.html    # guia para novos estagiários
+│   ├── trilha-estagiario.html  # trilha de aprendizado
+│   ├── projetos-overview.html  # lista de todos os projetos
+│   ├── ecosistema.html         # o mapa do ecossistema (apelido interno: Eco Mundo)
+│   ├── status.html             # estado publicado de cada produto
+│   ├── glossario.html
+│   ├── projeto-*.html          # 15 fichas de produto (uma por projeto)
+│   ├── pdv/ (16) · hub/ (10) · area51/ (6) · gaspar/ (5) · circuito/ (3) · politica/ (1)
+│   ├── sitemap.xml · robots.txt · CNAME
+│   └── assets/
+│       ├── css/ · js/ · vendor/ · fonts/ · img/ · pdv/
+│       ├── wiki.css · wiki.js  # estilo e navegação
+│       └── js/wiki-search.js   # busca interna
+├── scripts/                    # utilitários de consolidação das wikis das lojas
+└── tmp/                        # notas de trabalho
 ```
 
-## Migração Realizada
+São **69 páginas publicadas**: 28 na raiz de `docs/` e 41 nas seis seções. Não há CDN externa — Bootstrap, ícones e fontes vêm de `docs/assets/vendor/` e `docs/assets/fonts/`.
 
-### Antes (Área 51 Wiki)
+## Migração (histórico)
 
-- Localização: `D:\dev\site\cara-core\area51\wiki\`
-- Foco: Documentação técnica apenas do projeto Área 51
-- Público: Desenvolvedores experientes
+A wiki nasceu como uma pasta dentro da loja da Área 51 e foi unificada num portal só.
 
-### Depois (Wiki Unificado)
-
-- Localização: `D:\dev\site\cara-core\wiki\`
-- Foco: **Todos os projetos** (PDV, Ink Agenda, Minerador 4.0, Reino OIDC, Seed, Circuito Ferradura, Hub, Área 51, Helianto) com explicações para leigos e estagiários
-- Público: **Estagiários**, colaboradores e interessados em geral
-
-### Links Atualizados
-
-- `index.html` rodapé: `area51/wiki/` → `wiki/`
-- `portfolio.html` rodapé: `area51/wiki/` → `wiki/`
-- Título atualizado: "Wiki Técnico - Guia para Estagiários e Colaboradores"
+- **Antes** — `area51/wiki/`: documentação técnica do projeto Área 51, escrita para quem já programa.
+- **Depois** — este repositório (`caracore-wiki`), publicado como **wiki.caracore.com.br** a partir de `docs/`, cobrindo todos os projetos com linguagem para leigos e estagiários.
+- **Título do portal**: "Wiki Cara Core — Portal de Conhecimento". O rótulo antigo ("Wiki Técnico - Guia para Estagiários e Colaboradores") não circula mais.
 
 ## Características do Design
 
 ### Paleta de Cores por Projeto
+
+Cada produto tem um gradiente próprio, definido em `docs/assets/css/wiki.css` e nos arquivos `projeto-*.css`:
 
 - **CaraCore Hub**: Gradiente azul-verde (`#43cea2` → `#185a9d`)
 - **CaraCore Seed**: Gradiente laranja-amarelo (`#f7971e` → `#ffd200`)
@@ -85,18 +96,22 @@ wiki/
 
 ### Seções Especiais
 
-- **Leigos**: Fundo azul claro com explicações simples
-- **Estagiários**: Fundo roxo claro com orientações técnicas
-- **Alertas por Nível**: Iniciante (verde), Intermediário (amarelo), Avançado (vermelho)
+- **Leigos**: bloco de fundo claro com a explicação simples (`.leigos-section`, `wiki.css:364`)
+- **Estagiários**: bloco de fundo próprio com a orientação técnica (`.estagiario-section`, `wiki.css:372`)
+- **Alertas**: os três blocos aparecem em 6 páginas; nas demais o texto corre corrido
+- **Níveis de dificuldade**: iniciante, intermediário e avançado aparecem como **texto** em 4 páginas (`contribuindo.html`, `tecnologias.html`, `projeto-hub.html`, `circuito/roteiro-pedagogico.html`) — não há um sistema de cores por nível
 
 ## Funcionalidades JavaScript
 
-- **Navegação ativa** - Destaca página atual no menu
-- **Busca interna** - Filtra conteúdo em tempo real
-- **Animações suaves** - Fade-in para cards e elementos
-- **Smooth scroll** - Navegação suave para âncoras
-- **Menu responsivo** - Colapsa automaticamente em mobile
-- **Lazy loading** - Carregamento otimizado de imagens
+- **Navegação ativa** — destaca a página atual no menu (`wiki.js:24`)
+- **Busca interna** — `assets/js/wiki-search.js` filtra o conteúdo a partir de um índice local de páginas e seções
+- **Filtro e recolhimento das fichas** — a lista de projetos filtra por texto e mostra mais itens sob demanda (`wiki.js:267`)
+- **Rolagem suave para âncoras** — `scroll-behavior: smooth` em `wiki.css:677`; com `prefers-reduced-motion: reduce` volta a ser imediata (`wiki-responsive.css:733`, `:742`)
+- **Tema claro e escuro** — escolha guardada em `localStorage` (`theme-toggle.js:24`, `:58`)
+- **Menu responsivo** — colapsa em celular (`wiki.js:52`)
+- **Fade-in** — só nos resultados da busca (`wiki-search.js:708`), não em todos os cards
+- **Imagens com `loading="lazy"`** — em 3 páginas, não no portal inteiro
+- **Analytics sob consentimento** — o Google Analytics só carrega depois do aceite gravado em `cc-ga-consent` (`analytics.js:12`)
 
 ## Público-Alvo
 
@@ -123,7 +138,7 @@ wiki/
 
 Para estagiários ou dúvidas sobre o Wiki:
 
-- **Email**: [suporte@caracore.com.br]
+- **Email**: [suporte@caracore.com.br](mailto:suporte@caracore.com.br)
 - **Wiki publicada**: [wiki.caracore.com.br](https://wiki.caracore.com.br/)
 
 ---
