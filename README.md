@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/assets/img/mascote-eco-frente.png" alt="Mascote do CaraCore Eco, com relógio no peito e sinal sobre a cabeça" width="180" height="217">
+</p>
+
 # Wiki da Cara Core Informática
 
 ## Sobre este Wiki
