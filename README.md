@@ -1,5 +1,6 @@
 <p align="center">
-  <img src="docs/assets/img/mascote-eco-frente.png" alt="Mascote do CaraCore Eco, com relógio no peito e sinal sobre a cabeça" width="180" height="217">
+  <img src="docs/assets/img/mascote-eco-frente.png" alt="Mascote silencioso do CaraCore Eco, com relógio no peito e sinal sobre a cabeça" width="180" height="217"><br>
+  <small>Eco acompanha em silêncio.</small>
 </p>
 
 # Wiki da Cara Core Informática
