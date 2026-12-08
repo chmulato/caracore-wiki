@@ -181,7 +181,7 @@ function initWikiSearch() {
         },
         {
             title: 'CaraCore Eco',
-            description: 'Tempo de ocupação por mesa, comanda ou credencial — app Android com o pacote 1.0.1 publicado, baixável na Central, casca de validação sem auto-atualização',
+            description: 'Tempo de ocupação por mesa, comanda ou credencial — app Android com o pacote 1.0.3 (08/12/2026) publicado, casca React/Capacitor, baixável na Central; aviso no app ainda não aparece',
             url: 'projeto-eco.html',
             tags: ['eco', 'caracore eco', 'ocupação', 'tempo', 'mesa', 'comanda', 'android', 'sqlite', 'tcc'],
             category: 'projeto'
