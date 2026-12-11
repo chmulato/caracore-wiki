@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CaraCore Eco | Wiki Cara Core</title>
-  <meta name="description" content="CaraCore Eco: quanto tempo cada mesa, comanda ou credencial fica ocupada. App Android com SQLite no aparelho, com o pacote 1.0.6 publicado em 09/12/2026 e baixável na Central de Downloads; as versões anteriores ficam nas releases do GitHub.">
+  <meta name="description" content="CaraCore Eco: guia prático do app Android que mede tempo de ocupação. Como instalar a 1.0.7 pela Central de Downloads e usar no dia a dia: leitura, gráfico por dia, semana e mês, fonte Bluetooth ou Wi-Fi.">
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
   <link rel="stylesheet" href="assets/css/wiki.css">
@@ -14,7 +14,7 @@
   <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
     <!-- Meta tags Open Graph -->
     <meta property="og:title" content="CaraCore Eco | Wiki Cara Core">
-    <meta property="og:description" content="Quanto tempo cada mesa, comanda ou credencial fica ocupada. App Android com SQLite no aparelho, com o pacote 1.0.6 publicado em 09/12/2026 e baixável na Central de Downloads; as versões anteriores ficam nas releases do GitHub.">
+    <meta property="og:description" content="Guia prático do app Android que mede tempo de ocupação. Instalação da 1.0.7 pela Central de Downloads e o uso no dia a dia: leitura, gráfico por dia, semana e mês, fonte Bluetooth ou Wi-Fi.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://wiki.caracore.com.br/projeto-eco.html">
     <meta property="og:image" content="https://wiki.caracore.com.br/assets/img/og-wiki-1200x630.png">
@@ -30,7 +30,7 @@
       "@id": "https://wiki.caracore.com.br/projeto-eco.html#webpage",
       "name": "CaraCore Eco",
       "url": "https://wiki.caracore.com.br/projeto-eco.html",
-      "description": "CaraCore Eco: quanto tempo cada mesa, comanda ou credencial fica ocupada. App Android com SQLite no aparelho, com o pacote 1.0.6 publicado em 09/12/2026 e baixável na Central de Downloads; as versões anteriores ficam nas releases do GitHub.",
+      "description": "Guia prático do app Android que mede tempo de ocupação. Instalação da 1.0.7 pela Central de Downloads e o uso no dia a dia: leitura, gráfico por dia, semana e mês, fonte Bluetooth ou Wi-Fi.",
       "inLanguage": "pt-BR",
       "isPartOf": {
         "@type": "WebSite",
@@ -85,7 +85,7 @@
     <div class="wiki-content wiki-home">
       <div class="wiki-header">
         <h1><i class="bi bi-broadcast"></i> CaraCore Eco</h1>
-        <p class="wiki-lede">O Eco mede <strong>tempo de ocupação</strong>: quanto tempo cada mesa, comanda ou credencial fica em cada parte do local, e quantos estão ocupados agora. É um app Android que roda no aparelho da casa. <strong>O pacote 1.0.6 está publicado (09/12/2026) e se instala no aparelho, manualmente, pela Central de Downloads; as versões anteriores ficam nas releases do GitHub.</strong></p>
+        <p class="wiki-lede">Guia prático do app que mede <strong>quanto tempo cada mesa, comanda, cartão ou pulseira fica ocupada</strong> em cada parte do local. Instalação pela Central de Downloads, leitura no celular e o que conferir na tela.</p>
         <div class="text-center mt-3">
           <img class="img-fluid bg-light rounded" src="assets/img/mascote-eco-frente.png" alt="Mascote silencioso do CaraCore Eco, com relógio no peito e sinal sobre a cabeça" width="180" height="217" decoding="async"><br>
           <small>Eco acompanha em silêncio.</small>
@@ -93,7 +93,7 @@
       </div>
 
       <div class="alert alert-warning" role="note">
-        <i class="bi bi-cone-striped"></i> <strong>Versão publicada.</strong> O pacote 1.0.6, de 09/12/2026, mantém a casca React/Capacitor sobre o mesmo núcleo Java do aparelho: painel de cobertura com fonte Wi-Fi ou Bluetooth, período e relatório local, com a camada web da leitura que estreou na 1.0.5 — a pílula de estado, a cor, o botão e a linha de orientação saem de um único estado calculado, com quatro situações (nunca iniciada, ativa, pausada pelo operador e bloqueada por ação necessária); o botão só oferece <strong>Pausar</strong> quando a leitura está ativa, e recusar a janela de permissão não é mais confundido com o operador ter desligado a leitura. <strong>O último upgrade ensaiado no aparelho de teste</strong> (AVD <code>eco-rel-33</code>, API 33) foi o da <strong>1.0.3 sobre a 1.0.1</strong>, em 08/12/2026: <code>adb install -r</code> devolveu <code>Success</code>, as 16 linhas do <code>caracore_eco.db</code> (esquema v1) continuaram lá e nasceu o <code>eco_cobertura.db</code> (<code>user_version</code> 3). <strong>A instalação da 1.0.6 por cima da 1.0.5, com os dados anteriores no aparelho, não foi ensaiada</strong>; a compatibilidade está provada pela assinatura (mesma chave) e pelo <code>versionCode</code> maior (7 &gt; 6). <strong>O aviso de atualização dentro do app ainda não aparece:</strong> o pacote leva o cliente do canal e a chave pública embutidos e consulta o gateway, mas o canal serve manifesto plano, sem envelope assinado, e o cliente só exibe aviso de anúncio assinado — a atualização é manual, baixando o <code>.apk</code>.
+        <i class="bi bi-cone-striped"></i> <strong>Versão 1.0.7, publicada em 11/12/2026 (código 8).</strong> O pacote não foi instalado em aparelho nesta rodada; o último teste de instalação por cima foi a 1.0.3 sobre a 1.0.1, em 08/12/2026, sem perder dados. O app não se atualiza sozinho: baixe o arquivo novo e instale por cima.
       </div>
 
       <div class="project-card mb-4">
@@ -103,76 +103,82 @@
             <span class="tech-badge">SQLite no aparelho</span>
             <span class="tech-badge">Sem servidor obrigatório</span>
             <span class="tech-badge">Licença MIT</span>
-            <span class="tech-badge">Pacote 1.0.6 publicado</span>
-            <span class="tech-badge">Casca React/Capacitor</span>
+            <span class="tech-badge">Pacote 1.0.7 publicado</span>
           </div>
 
-          <div class="alert alert-info" role="note">
-            <strong>O pacote 1.0.6 está publicado.</strong> A etiqueta <code>v1.0.6</code> e a release estão no repositório da oficina, <a href="https://github.com/chmulato/caracore-eco/releases/tag/v1.0.6" target="_blank" rel="noopener">chmulato/caracore-eco</a>, com o <code>.apk</code> (3.417.188 bytes), o <code>SHA256SUMS.txt</code> (89 bytes) e o <code>CERT-FINGERPRINT-1.0.6.txt</code> (7.326 bytes); a Central de Downloads serve os mesmos bytes, em <a href="https://download.caracore.com.br/eco/" target="_blank" rel="noopener">download.caracore.com.br/eco/</a> — <strong>só a versão atual, três arquivos medidos com 200 em 09/12/2026</strong>. <strong>A 1.0.6 mantém a casca React/Capacitor</strong> (módulo <code>ionic/android</code>, <code>versionCode</code> 7), sobre o mesmo núcleo Java, com a camada web da leitura que estreou na 1.0.5: quatro situações com rótulo e cor próprios, e o botão só oferece <strong>Pausar</strong> quando a leitura está ativa; o módulo nativo legado fica em <code>versionCode</code> 3 / 1.0.2 de propósito e não substitui este pacote. <strong>As versões anteriores saíram da Central</strong> em 09/12/2026: a 1.0.5 (3.413.956 bytes), a 1.0.4 (3.411.536 bytes), a 1.0.3 (3.388.829 bytes) e a 1.0.1 (226.192 bytes), com as certidões, continuam nas releases do GitHub (<code>v1.0.5</code>, <code>v1.0.4</code>, <code>v1.0.3</code> e <code>v1.0.1</code>), com o SHA-256 de cada arquivo; as URLs antigas da Central respondem 404. <strong>O último upgrade medido</strong> foi a 1.0.1 instalada coberta pela 1.0.3 sem desinstalar (<code>adb install -r</code> = <code>Success</code>), as 16 linhas anteriores do <code>caracore_eco.db</code> preservadas (16/16) e o <code>eco_cobertura.db</code> nascido com <code>user_version</code> 3; a instalação da 1.0.6 sobre a 1.0.5 não foi ensaiada, mas a chave é a mesma desde a 1.0.0 e o <code>versionCode</code> é maior. <strong>Em 06/12/2026 a 1.0.0 saiu da oferta:</strong> a release <code>v1.0.0</code> foi posta como rascunho e <code>caracore-eco-1.0.0.apk</code> responde 404 na Central e na release. <strong>A instalação é manual, feita pelo arquivo, fora de qualquer loja de terceiros;</strong> como a chave é a mesma desde a 1.0.0, instalar por cima preserva o banco do aparelho. O canal do gateway está ativo e serve a 1.0.6, mas entrega manifesto plano sem envelope assinado, então o app publicado ainda não mostra aviso — o detalhe está na tabela abaixo. Não existe repositório <code>caracore-eco-releases</code> (medido 404 em 30/11/2026).
-          </div>
-
-          <div class="row g-4">
-            <div class="col-md-6">
-              <h2 class="h5"><i class="bi bi-people"></i> O que muda para você</h2>
-              <p>Todo dono de restaurante, buffete, casa de show ou espaço de atendimento faz de cabeça a conta de quanto tempo cada mesa fica ocupada e quantos estão lá agora. É essa conta que vira mesa parada depois do horário, fila no buffet ou área acima da capacidade. O Eco faz a conta com instrumento em vez de achismo.</p>
-              <ul class="feature-list">
-                <li>Entrada e saída de cada objeto em cada zona, com o tempo que ele ficou ali</li>
-                <li>Inventário instantâneo: o que está ocupado agora, sem precisar de pergunta nem de relatório</li>
-                <li>Aviso visual quando uma mesa ou área passa da faixa configurada para aquele período</li>
-                <li>Consulta e exportação locais, para o gestor conferir o número dele quando quiser</li>
-                <li>Nada disso depende de internet, de servidor alugado ou de cadastro de pessoa</li>
-              </ul>
-            </div>
-            <div class="col-md-6">
-              <h2 class="h5"><i class="bi bi-code"></i> Detalhe opcional</h2>
-              <p>O produto é um app Android no pacote <code>br.com.caracore.eco</code>, com o domínio em Java compilado com <code>--release 8</code>. O banco é SQLite no aparelho (<code>caracore_eco.db</code>), criado pelo <code>EsquemaBanco</code> com 11 tabelas, 5 visões e 14 índices.</p>
-              <ul class="feature-list">
-                <li><strong>Oficina:</strong> <code>caracore-eco</code> — a release <code>v1.0.6</code> está no próprio repositório da oficina, não em <code>caracore-eco-releases</code></li>
-                <li><strong>Vitrine:</strong> <code>eco.caracore.com.br</code>, servida pelo Pages do próprio repositório</li>
-                <li><strong>Baixável:</strong> <code>download.caracore.com.br/eco/</code> (Central de Downloads), re-medido em <strong>09/12/2026</strong>: a Central serve <strong>só a versão atual</strong> — <code>caracore-eco-1.0.6.apk</code> (3.417.188 bytes, SHA-256 <code>57a04d27…92c6b03</code>), <code>SHA256SUMS.txt</code> (89 bytes, uma linha) e <code>CERT-FINGERPRINT-1.0.6.txt</code> (7.326 bytes). <strong>As versões anteriores ficam nas releases do GitHub:</strong> a 1.0.5 (3.413.956 bytes, <code>eda0e7db…28b4a46c</code>), a 1.0.4 (3.411.536 bytes, <code>ddc487c0…6830b4c3</code>), a 1.0.3 (3.388.829 bytes, <code>12608f4b…6f03c9f4</code>) e a 1.0.1 (226.192 bytes, <code>9aded617…e930ddfa</code>), cada uma com o APK e a certidão anexados; os endereços da Central que apontavam para as versões anteriores — os APKs, as certidões e o <code>CERT-FINGERPRINT.txt</code> medido na 1.0.0 — respondem <strong>404</strong> desde 09/12/2026. <strong>A 1.0.0 saiu da oferta:</strong> o pacote tinha falha ao abrir no aparelho, a release <code>v1.0.0</code> foi posta como rascunho em 06/12/2026 e <code>caracore-eco-1.0.0.apk</code> responde <strong>404</strong> na Central e na release</li>
-                <li><strong>Estado do código:</strong> no tronco existem o domínio de residência, o esquema, a camada de aparelho, a leitura por rádio (Wi-Fi e BLE), o cliente do canal de atualização, o <code>AndroidManifest</code> e o projeto Gradle; <code>minSdk</code> 24 e <code>targetSdk</code> 35, <code>versionCode</code> 7 e <code>versionName</code> 1.0.6 são os valores do pacote publicado; na 1.0.5 eles foram lidos no APK com <code>aapt2</code>. <strong>A interface publicada é a casca React/Capacitor</strong> (<code>ionic/android</code>, ativos em <code>assets/public</code>, <code>webDir dist</code> sem servidor remoto) — painel de cobertura com fonte, período e relatório local —, rodando sobre o núcleo Java; o módulo nativo legado (<code>android/</code>) fica em 1.0.2 / <code>versionCode</code> 3 de propósito e não substitui o pacote publicado</li>
-                <li><strong>Licença:</strong> MIT sobre o código; marca, mascote, arte e textos ficam reservados</li>
-              </ul>
-            </div>
-          </div>
-
-          <section class="mt-4" aria-labelledby="unidade">
-            <h2 class="h5" id="unidade">O que o Eco conta como “unidade”</h2>
-            <p>O Eco acompanha <strong>objeto, não pessoa</strong>. O tipo do objeto é fixo no esquema, na tabela de sessão:</p>
-            <ul class="feature-list">
-              <li><code>MESA</code> — mesa física de restaurante ou salão</li>
-              <li><code>COMANDA</code> — comanda aberta pelo garçom</li>
-              <li><code>CARTAO</code> — cartão, pulseira ou credencial emitida pela casa</li>
-              <li><code>OBJETO</code> — qualquer item que represente um período de ocupação</li>
-            </ul>
-            <p class="mb-0">Por isso o número que sai na tela é tempo de ocupação por objeto. Onde a casa precisa de contagem de pessoas, ela precisa de outro instrumento: o Eco não afirma quantas pessoas entraram.</p>
+          <section class="mt-4" aria-labelledby="instalar">
+            <h2 class="h5" id="instalar"><i class="bi bi-download"></i> Baixar e instalar</h2>
+            <p>Tudo se faz pelo celular, sem cadastro e sem loja de aplicativos.</p>
+            <ol>
+              <li>Toque no link do arquivo: <a href="https://download.caracore.com.br/eco/caracore-eco-1.0.7.apk" target="_blank" rel="noopener">caracore-eco-1.0.7.apk</a> (3.473.304 bytes). Ele baixa direto da Central de Downloads.</li>
+              <li>Abra o arquivo baixado. O Android pode pedir para liberar a instalação para o navegador que você usou — libere só para ele.</li>
+              <li>Instale por cima da versão anterior. Não desinstale antes: a chave é a mesma desde a 1.0.0, então o histórico do aparelho fica.</li>
+              <li>Na primeira abertura, aceite as permissões de Bluetooth e de avisos. É o que a leitura usa.</li>
+            </ol>
+            <p>Funciona em <strong>Android 7.0 ou superior</strong>, medido na 1.0.5; o requisito não foi remedido para a 1.0.7.</p>
+            <p class="mb-0">Se quiser conferir o arquivo, a mesma pasta da Central tem o <code>SHA256SUMS.txt</code> (89 bytes). O resumo do pacote 1.0.7 é <code>eb1e3f91…fe9a5</code>.</p>
           </section>
 
-          <section class="mt-4" aria-labelledby="dois-clientes">
-            <h2 class="h5" id="dois-clientes">Dois clientes, um motor</h2>
-            <p>O motor foi escrito para o turno de restaurante e generaliza para o evento com participantes credenciados sem mudar uma linha de domínio. O que muda é o cadastro.</p>
+          <div class="alert alert-info" role="note">
+            <strong>GitHub só como referência técnica.</strong> A <a href="https://github.com/chmulato/caracore-eco/releases/tag/v1.0.7" target="_blank" rel="noopener">release v1.0.7</a> fica no repositório da oficina, com o mesmo pacote e a certidão do certificado; para instalar, use a Central. O aviso automático do app (<code>latest.json</code>) ainda está na 1.0.6 — por isso a atualização é manual.
+          </div>
+
+          <section class="mt-4" aria-labelledby="rotina">
+            <h2 class="h5" id="rotina">A rotina do dia</h2>
+            <ul class="feature-list">
+              <li><strong>Iniciar:</strong> o botão principal fica no topo direito da tela. Um toque começa a leitura.</li>
+              <li><strong>Pausar e retomar:</strong> o mesmo botão pausa quando a leitura está ativa e retoma de onde parou.</li>
+              <li><strong>Gráfico:</strong> alterne entre <strong>Dia</strong>, <strong>Semana</strong> e <strong>Mês</strong>. O período segue o calendário do aparelho.</li>
+              <li><strong>Ocupação agora:</strong> a tela mostra o que está ocupado neste momento, sem precisar de relatório.</li>
+              <li><strong>Faixa configurada:</strong> quando uma mesa ou área passa do limite do período, a tela avisa.</li>
+            </ul>
+          </section>
+
+          <section class="mt-4" aria-labelledby="fonte">
+            <h2 class="h5" id="fonte">Fonte, rádios e zeramento</h2>
+            <ul class="feature-list">
+              <li><strong>Bluetooth é o padrão.</strong> Ao trocar para Wi-Fi, o app pede confirmação antes de a mudança valer.</li>
+              <li><strong>Bluetooth desligado:</strong> se ele cair enquanto a rede está ativa, o gráfico ganha uma marca no trecho, para você saber que ali a leitura seguiu pela rede.</li>
+              <li><strong>Espera curta de rede:</strong> quando a rede falha, o app espera 6 segundos e confere de novo, até 5 conferidas, antes de seguir.</li>
+              <li><strong>Zerar contagem</strong> limpa só a sessão ativa. O histórico do aparelho não é apagado.</li>
+            </ul>
+          </section>
+
+          <section class="mt-4" aria-labelledby="conta">
+            <h2 class="h5" id="conta">O que o Eco conta</h2>
+            <p>O Eco acompanha <strong>objeto, não pessoa</strong>: mesa, comanda, cartão, pulseira ou credencial. O número na tela é tempo de ocupação por objeto — o app não diz quantas pessoas entraram.</p>
+            <p>O mesmo motor serve ao turno de restaurante e ao evento com público credenciado. O que muda é o cadastro:</p>
             <div class="table-responsive">
               <table class="table table-sm">
-                <thead><tr><th>Conceito no restaurante</th><th>Equivalente no evento</th><th>Onde mora no código</th></tr></thead>
+                <thead><tr><th>No restaurante</th><th>No evento</th></tr></thead>
                 <tbody>
-                  <tr><td>Zona (salão, buffet, caixa)</td><td>Setor delimitado (pista, camarote, área de alimentação)</td><td><code>ZonaConfig</code> (ÁREA / PONTO)</td></tr>
-                  <tr><td>Turno (almoço, jantar)</td><td>Janela do evento (portaria, show 1, show 2, saída)</td><td><code>PeriodoOperacao</code></td></tr>
-                  <tr><td>Mesa ou comanda</td><td>Pulseira, cartão ou credencial da bilheteria</td><td><code>CatalogoTags</code> + <code>UnidadeSessao</code></td></tr>
-                  <tr><td>Capacidade de lugares</td><td>Densidade máxima aceita pelo alvará do setor</td><td><code>PeriodoOperacao.capacidadeDeLugares()</code></td></tr>
+                  <tr><td>Zona (salão, buffet, caixa)</td><td>Setor delimitado (pista, camarote, alimentação)</td></tr>
+                  <tr><td>Turno (almoço, jantar)</td><td>Janela do evento (portaria, show, saída)</td></tr>
+                  <tr><td>Mesa ou comanda</td><td>Pulseira, cartão ou credencial</td></tr>
+                  <tr><td>Capacidade de lugares</td><td>Densidade máxima do setor</td></tr>
                 </tbody>
               </table>
             </div>
           </section>
 
           <section class="mt-4" aria-labelledby="dados">
-            <h2 class="h5" id="dados">Dados, rede e privacidade</h2>
+            <h2 class="h5" id="dados">Dados e privacidade</h2>
             <ul class="feature-list">
-              <li>Os dados nascem e ficam no aparelho da casa: não há conta, nem cadastro de pessoa, nem servidor de terceiros no meio do caminho</li>
-              <li>A única ida de rede prevista no código é a consulta ao canal de atualização, por HTTP GET. Não há envio de leituras, telemetria ou cadastros. <strong>O canal está ligado nos pacotes publicados desde a 1.0.3:</strong> a chave pública vai embutida (constante não vazia, classes do canal no dex), o serviço do turno é iniciado ao abrir a casca e consulta o gateway quando a janela do planejador permite. O que ainda não existe é o aviso: o gateway serve manifesto plano, sem envelope assinado, e o cliente só exibe anúncio assinado. <strong>A 1.0.1 saía desarmada</strong> — chave vazia e <code>0</code> linhas <code>&lt;uses-permission&gt;</code>; a 1.0.5 declara <strong>15 linhas <code>&lt;uses-permission&gt;</code></strong> medidas com <code>aapt2</code> (a contagem da 1.0.6 ainda não foi remedida) — 14 de plataforma, inclusive <code>INTERNET</code>, Bluetooth (varredura e conexão, mais as antigas até API 30), localização (fina, aproximada e em segundo plano), estado e multicast de Wi-Fi, estado de rede, serviço em primeiro plano de dispositivo conectado e notificações, mais a interna do receptor dinâmico —, porque a leitura é por rádio no próprio aparelho</li>
-              <li>Retenção padrão gravada no esquema: 30 dias de leituras e 180 dias de amostras</li>
-              <li>Ler anúncios BLE de aparelhos de terceiros é fora de escopo, por decisão do produto: quem é medido é quem tem credencial da casa</li>
-              <li>A área controlada tem contorno conhecido. Fora dela, o Eco não acompanha ninguém</li>
-              <li>Consulta e exportação (CSV e o próprio arquivo SQLite) são feitas no aparelho, pelo gestor</li>
+              <li>Os dados ficam no aparelho da casa. Não há conta, cadastro de pessoa nem servidor de terceiros no meio do caminho.</li>
+              <li>A única ida de rede é conferir se há versão nova. Nenhuma leitura sai do aparelho.</li>
+              <li>O banco guarda 30 dias de leituras e 180 dias de amostras.</li>
+              <li>O gestor consulta e exporta no próprio aparelho, em CSV ou no arquivo do banco.</li>
+              <li>Quem é medido é quem tem a credencial da casa. Aparelho de terceiro fica fora.</li>
+            </ul>
+          </section>
+
+          <section class="mt-4" aria-labelledby="detalhe">
+            <h2 class="h5" id="detalhe"><i class="bi bi-code"></i> Detalhe técnico</h2>
+            <ul class="feature-list">
+              <li><strong>Oficina:</strong> <code>caracore-eco</code>, com a release <code>v1.0.7</code> no próprio repositório.</li>
+              <li><strong>Pacote:</strong> <code>br.com.caracore.eco</code>, com o banco <code>caracore_eco.db</code> no aparelho.</li>
+              <li><strong>Licença:</strong> MIT sobre o código; marca, mascote, arte e textos ficam reservados.</li>
+              <li><strong>Medido na 1.0.5, não refeito na 1.0.7:</strong> 15 permissões declaradas no app e o alinhamento do pacote. A assinatura da 1.0.7 confere com a mesma chave das versões anteriores.</li>
             </ul>
           </section>
 
@@ -182,31 +188,28 @@
               <table class="table table-sm">
                 <thead><tr><th>Camada</th><th>Estado medido</th></tr></thead>
                 <tbody>
-                  <tr><td>Vitrine</td><td>No ar em <code>eco.caracore.com.br</code>, descrevendo o produto</td></tr>
-                  <tr><td>Código da oficina</td><td>No tronco publicado existem domínio, esquema, camada de aparelho, leitura por rádio (Wi-Fi e BLE), cliente do canal, <code>AndroidManifest</code> e projeto Gradle; a interface publicada é a casca React/Capacitor com o painel de cobertura</td></tr>
-                  <tr><td>APK</td><td>Publicado — <code>caracore-eco-1.0.6.apk</code>, 3.417.188 bytes, SHA-256 <code>57a04d27…92c6b03</code>, <code>versionCode</code> 7 / <code>versionName</code> 1.0.6; a contagem de <code>&lt;uses-permission&gt;</code>, a conferência de <code>zipalign</code> e o esquema de assinatura da 1.0.6 ainda não foram remedidos. Anteriores, <strong>só nas releases do GitHub desde 09/12/2026</strong> — <code>caracore-eco-1.0.5.apk</code>, 3.413.956 bytes, SHA-256 <code>eda0e7db…28b4a46c</code>; esquema v2 verdadeiro, v1, v3 e v4 falsos (lido com <code>apksigner verify -v</code>), <code>versionCode</code> 6 / <code>versionName</code> 1.0.5, 15 linhas <code>&lt;uses-permission&gt;</code>, <code>zipalign</code> conferido; <code>caracore-eco-1.0.4.apk</code>, 3.411.536 bytes, SHA-256 <code>ddc487c0…6830b4c3</code>; <code>caracore-eco-1.0.3.apk</code>, 3.388.829 bytes, <code>12608f4b…6f03c9f4</code>; e <code>caracore-eco-1.0.1.apk</code>, 226.192 bytes, <code>9aded617…e930ddfa</code>, a tela Java. Retirada — <code>caracore-eco-1.0.0.apk</code>, 225.956 bytes, SHA-256 <code>a81589fe…1183e650</code>: <strong>fora da oferta desde 06/12/2026</strong> porque a abertura inicial falhava no aparelho; a release <code>v1.0.0</code> virou rascunho e o arquivo responde 404 na Central e na release. O resumo da 1.0.0 fica aqui só para identificar quem tem esse pacote instalado; o que se instala por cima é o da linha 1.0.6</td></tr>
-                  <tr><td>Certificado</td><td>Chave da casa, autoassinada, alias <code>caracore-eco</code>, SHA-256 da chave <code>5d9d9d24…f411f51c</code> — o mesmo número nos seis pacotes (1.0.0, 1.0.1, 1.0.3, 1.0.4, 1.0.5 e 1.0.6), medido com <code>apksigner</code>, o que permite instalar a 1.0.6 por cima da 1.0.5 sem desinstalar. Trocar a chave obriga desinstalar o app e perde o banco local do aparelho, por isso a custódia é do dono e fora do repositório</td></tr>
-                  <tr><td>Central de Downloads</td><td><code>download.caracore.com.br/eco/</code> serve <strong>3 arquivos com 200</strong>, re-medido em 09/12/2026: <code>caracore-eco-1.0.6.apk</code> (3.417.188), <code>SHA256SUMS.txt</code> (89, uma linha) e <code>CERT-FINGERPRINT-1.0.6.txt</code> (7.326). <strong>A Central serve só a versão atual:</strong> as versões anteriores saíram dela em 09/12/2026 — os APKs, as certidões e o <code>CERT-FINGERPRINT.txt</code> medido na 1.0.0 — e respondem <strong>404</strong>; elas continuam nas releases do GitHub, com o SHA-256 de cada arquivo. <code>caracore-eco-1.0.0.apk</code> também responde <strong>404</strong> (retirada em 06/12/2026). O cartão do produto na loja é <a href="https://download.caracore.com.br/download.html#eco" target="_blank" rel="noopener">download.caracore.com.br/download.html#eco</a>. O <code>.apk</code> da Central é byte a byte o mesmo da release (<code>cmp</code>), e os textos de conferência são os mesmos arquivos (89 e 7.326 bytes) — a chave <code>5d9d9d24…</code>, o resumo do pacote <code>57a04d27…92c6b03</code> conferem nos dois lados.</td></tr>
-                  <tr><td>Etiqueta de release</td><td><code>v1.0.6</code>, com a release pública em 09/12/2026 e os três ativos: o <code>.apk</code> (3.417.188 bytes), o <code>SHA256SUMS.txt</code> (89 bytes) e o <code>CERT-FINGERPRINT-1.0.6.txt</code> (7.326 bytes). É a release mais nova do Eco. Anteriores, com o pacote e a certidão anexados: <code>v1.0.5</code>, anotada, sobre <code>e50460a</code>, com a release pública em 09/12/2026 às 08:33 BRT (11:33Z) — <code>.apk</code> de 3.413.956 bytes e <code>CERT-FINGERPRINT-1.0.5.txt</code> de 5.953 bytes —, <code>v1.0.4</code> (09/12/2026), <code>v1.0.3</code> (08/12/2026, sobre <code>33893d8</code>) e <code>v1.0.1</code> (30/11/2026, sobre <code>775af8d</code>); é delas que sai hoje quem precisa de versão antiga. No histórico, <code>v1.0.0</code>, anotada, sobre <code>28712ec</code>, publicada em 29/11/2026 às 19:59 BRT e <strong>posta como rascunho em 06/12/2026</strong>: a etiqueta continua no repositório, os ativos deixam de ser oferecidos</td></tr>
-                  <tr><td>Repositório de releases</td><td>Não existe <code>caracore-eco-releases</code> (404 medido em 30/11/2026) — a release vive no próprio repositório da oficina</td></tr>
-                  <tr><td>Canal de atualização</td><td><code>api.caracore.com.br/releases/eco/latest.json</code> está ativo e responde <strong>200 com a 1.0.6</strong>: o <code>downloadUrl</code> aponta para <code>v1.0.6</code> e o <code>sha256</code> é <code>57a04d27…92c6b03</code>. Os pacotes publicados desde a 1.0.3 levam o cliente do canal e a chave pública embutidos — o serviço do turno, iniciado ao abrir a casca, bate no planejador a cada 30 s e, quando a janela permite, faz um único GET. <strong>O aviso ainda não aparece:</strong> o canal devolve manifesto plano, sem os campos <code>payload</code> e <code>signature</code>, e o cliente só exibe novidade de anúncio assinado; a atualização segue manual pela Central</td></tr>
+                  <tr><td>Vitrine</td><td>No ar em <code>eco.caracore.com.br</code>, com o botão que baixa a 1.0.7 da Central de Downloads</td></tr>
+                  <tr><td>APK</td><td>Publicado — <code>caracore-eco-1.0.7.apk</code>, 3.473.304 bytes, impressão digital <code>eb1e3f91…fe9a5</code>, código 8 / 1.0.7. Anteriores, <strong>só nas releases do GitHub</strong>: 1.0.6 (3.417.188 bytes, <code>57a04d27…92c6b03</code>), 1.0.5 (3.413.956, <code>eda0e7db…28b4a46c</code>), 1.0.4 (3.411.536, <code>ddc487c0…6830b4c3</code>), 1.0.3 (3.388.829, <code>12608f4b…6f03c9f4</code>) e 1.0.1 (226.192, <code>9aded617…e930ddfa</code>). Retirada — 1.0.0 (225.956 bytes, <code>a81589fe…1183e650</code>), fora da oferta desde 06/12/2026 porque a abertura falhava no aparelho</td></tr>
+                  <tr><td>Certificado</td><td>Chave da casa, autoassinada, alias <code>caracore-eco</code>, impressão digital da chave <code>5d9d9d24…f411f51c</code> — o mesmo número nos sete pacotes (1.0.0 a 1.0.7), o que permite instalar por cima sem desinstalar. Trocar a chave obriga desinstalar o app e perde o banco do aparelho, por isso a custódia é do dono e fora do repositório</td></tr>
+                  <tr><td>Central de Downloads</td><td><code>download.caracore.com.br/eco/</code> serve <strong>só a versão atual</strong>: o pacote 1.0.7, o <code>SHA256SUMS.txt</code> (89 bytes) e a certidão <code>CERT-FINGERPRINT-1.0.7.txt</code>. As versões anteriores saíram da Central e continuam nas releases do GitHub, com o resumo de cada arquivo. O cartão do produto na loja é <a href="https://download.caracore.com.br/download.html#eco" target="_blank" rel="noopener">download.caracore.com.br/download.html#eco</a></td></tr>
+                  <tr><td>Etiqueta de release</td><td><code>v1.0.7</code>, com a release pública em 11/12/2026 e os três ativos: o pacote (3.473.304 bytes), o <code>SHA256SUMS.txt</code> (89 bytes) e a certidão da 1.0.7. É a release mais nova do Eco. Anteriores, com o pacote e a certidão anexados: <code>v1.0.6</code> (09/12/2026), <code>v1.0.5</code> (09/12/2026), <code>v1.0.4</code> (09/12/2026), <code>v1.0.3</code> (08/12/2026) e <code>v1.0.1</code> (30/11/2026). No histórico, <code>v1.0.0</code>: a etiqueta continua no repositório, os ativos deixam de ser oferecidos desde 06/12/2026</td></tr>
+                  <tr><td>Canal de atualização</td><td>O canal ainda anuncia a 1.0.6 (nota no topo da página). Por isso o app publicado não mostra aviso e não baixa nem instala versão nova sozinho: a atualização é manual, pela Central</td></tr>
                   <tr><td>Preço</td><td>Nenhuma página nossa anuncia preço, plano ou assinatura do Eco</td></tr>
-                  <tr><td>Calendário</td><td>1.0.0 lançada em 29/11/2026, 1.0.1 em 30/11/2026 como correção de manutenção, 1.0.3 em 08/12/2026 e 1.0.4, 1.0.5 e 1.0.6 em 09/12/2026, as cascas React/Capacitor; a próxima versão tem lançamento previsto para 30/12/2026, ainda sem pacote publicado</td></tr>
+                  <tr><td>Calendário</td><td>1.0.0 em 29/11/2026, 1.0.1 em 30/11/2026, 1.0.3 em 08/12/2026, 1.0.4, 1.0.5 e 1.0.6 em 09/12/2026 e 1.0.7 em 11/12/2026; a próxima versão tem lançamento previsto para 30/12/2026, ainda sem pacote publicado</td></tr>
                 </tbody>
               </table>
             </div>
-            <p class="mb-0">O Eco é satélite no <a href="ecosistema.html">portfólio</a>: existe, tem vitrine, e não desloca a fila dos quatro produtos do núcleo (PDV, CSO, Hub e Ink Agenda). As verificações automatizadas rodam na oficina; a homologação operacional do produto não foi feita. A wiki não publica builds internos nem números de gate — quando um resultado depende de portão, QA ou homologação, ele aparece aqui como pendente.</p>
+            <p class="mb-0">O Eco é satélite no <a href="ecosistema.html">portfólio</a>: tem vitrine e guia, e não desloca a fila dos quatro produtos do núcleo (PDV, CSO, Hub e Ink Agenda). A wiki não publica builds internos: o que depende de homologação aparece aqui como pendente.</p>
           </section>
 
           <section class="alert alert-warning mt-4 mb-0" aria-labelledby="o-que-nao-ha">
             <h2 class="h5" id="o-que-nao-ha">O que não há hoje</h2>
             <ul class="mb-0">
-              <li>Não há QR code nem distribuição por loja de terceiros: quem instala o Eco baixa o <code>.apk</code> da Central e abre o arquivo no aparelho. Fora de <code>download.caracore.com.br/eco/</code> (só a versão atual) e das releases do GitHub (a <code>v1.0.6</code> e as anteriores), um instalador do Eco que circule hoje não saiu da Cara Core — a release <code>v1.0.0</code> virou rascunho em 06/12/2026 e parou de ser fonte de instalação.</li>
-              <li>Não há homologação operacional do produto: a 1.0.6 publica a casca React/Capacitor com o painel de cobertura (fonte Wi-Fi ou Bluetooth, período e relatório local) e a leitura com quatro estados na tela, sem cliente em operação.</li>
-              <li>A leitura é por rádio no próprio aparelho (Wi-Fi e varredura BLE, com as permissões declaradas); não há leitor de sensor físico nesta versão, e ler anúncios BLE de aparelhos de terceiros é fora de escopo.</li>
-              <li>O canal de atualização está ativo e serve a 1.0.6, mas o aviso no app ainda não aparece: o gateway serve o manifesto plano, sem envelope assinado, e o app publicado não baixa nem instala versão nova sozinho.</li>
-              <li>Não há cliente em operação, resultado medido em campo nem depoimento.</li>
-              <li>Não há preço, plano nem assinatura anunciados.</li>
+              <li>O Eco não está em loja de aplicativos nem tem QR code: quem instala usa o arquivo da Central, fora das releases do GitHub, que guardam só as versões anteriores.</li>
+              <li>Não há homologação operacional: a 1.0.7 não foi instalada em aparelho nesta rodada e não há cliente em operação.</li>
+              <li>A leitura é feita pelo próprio aparelho; não há leitor de sensor físico, e aparelho de terceiro fica fora do escopo.</li>
+              <li>O aviso de versão nova dentro do app ainda não aparece, porque o canal ainda anuncia a 1.0.6; por isso a atualização é manual.</li>
+              <li>Não há resultado medido em campo, depoimento, preço, plano nem assinatura.</li>
             </ul>
           </section>
 
@@ -214,8 +217,8 @@
             <a href="https://eco.caracore.com.br/" class="btn-wiki" target="_blank" rel="noopener">
               <i class="bi bi-shop"></i> Vitrine do Eco
             </a>
-            <a href="https://download.caracore.com.br/eco/" class="btn-wiki" target="_blank" rel="noopener">
-              <i class="bi bi-download"></i> Baixar a 1.0.6 na Central
+            <a href="https://download.caracore.com.br/eco/caracore-eco-1.0.7.apk" class="btn-wiki" target="_blank" rel="noopener">
+              <i class="bi bi-download"></i> Baixar a 1.0.7 na Central
             </a>
             <a href="https://caracore.com.br/publications/livros/tcc.html" class="btn-wiki" target="_blank" rel="noopener">
               <i class="bi bi-journal-text"></i> Base teórica (TCC)
