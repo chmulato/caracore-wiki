@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CaraCore Eco | Wiki Cara Core</title>
-  <meta name="description" content="CaraCore Eco: guia prático do app Android que mede tempo de ocupação. Como instalar a 1.0.7 pela Central de Downloads e usar no dia a dia: leitura, gráfico por dia, semana e mês, fonte Bluetooth ou Wi-Fi.">
+  <meta name="description" content="CaraCore Eco: app Android que mede a ocupação de mesas, comandas e pulseiras. Como instalar e atualizar a versão 1.0.7 pela Central de Downloads.">
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
   <link rel="stylesheet" href="assets/css/wiki.css">
@@ -14,7 +14,7 @@
   <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
     <!-- Meta tags Open Graph -->
     <meta property="og:title" content="CaraCore Eco | Wiki Cara Core">
-    <meta property="og:description" content="Guia prático do app Android que mede tempo de ocupação. Instalação da 1.0.7 pela Central de Downloads e o uso no dia a dia: leitura, gráfico por dia, semana e mês, fonte Bluetooth ou Wi-Fi.">
+    <meta property="og:description" content="App Android que mede a ocupação de mesas, comandas e pulseiras, com os dados no aparelho. Versão 1.0.7 pela Central de Downloads.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://wiki.caracore.com.br/projeto-eco.html">
     <meta property="og:image" content="https://wiki.caracore.com.br/assets/img/og-wiki-1200x630.png">
@@ -30,7 +30,7 @@
       "@id": "https://wiki.caracore.com.br/projeto-eco.html#webpage",
       "name": "CaraCore Eco",
       "url": "https://wiki.caracore.com.br/projeto-eco.html",
-      "description": "Guia prático do app Android que mede tempo de ocupação. Instalação da 1.0.7 pela Central de Downloads e o uso no dia a dia: leitura, gráfico por dia, semana e mês, fonte Bluetooth ou Wi-Fi.",
+      "description": "App Android que mede a ocupação de mesas, comandas e pulseiras, com os dados no aparelho. Versão 1.0.7 pela Central de Downloads.",
       "inLanguage": "pt-BR",
       "isPartOf": {
         "@type": "WebSite",
@@ -85,149 +85,44 @@
     <div class="wiki-content wiki-home">
       <div class="wiki-header">
         <h1><i class="bi bi-broadcast"></i> CaraCore Eco</h1>
-        <p class="wiki-lede">Guia prático do app que mede <strong>quanto tempo cada mesa, comanda, cartão ou pulseira fica ocupada</strong> em cada parte do local. Instalação pela Central de Downloads, leitura no celular e o que conferir na tela.</p>
+        <p class="wiki-lede">Mede a ocupação de mesas, comandas e pulseiras; os dados ficam no aparelho.</p>
         <div class="text-center mt-3">
-          <img class="img-fluid bg-light rounded" src="assets/img/mascote-eco-frente.png" alt="Mascote silencioso do CaraCore Eco, com relógio no peito e sinal sobre a cabeça" width="180" height="217" decoding="async"><br>
-          <small>Eco acompanha em silêncio.</small>
+          <img class="img-fluid bg-light rounded" src="assets/img/mascote-eco-frente.png" alt="Mascote silencioso do CaraCore Eco, com relógio no peito e sinal sobre a cabeça" width="180" height="217" decoding="async">
         </div>
       </div>
 
       <div class="alert alert-warning" role="note">
-        <i class="bi bi-cone-striped"></i> <strong>Versão 1.0.7, publicada em 11/12/2026 (código 8).</strong> O pacote não foi instalado em aparelho nesta rodada; o último teste de instalação por cima foi a 1.0.3 sobre a 1.0.1, em 08/12/2026, sem perder dados. O app não se atualiza sozinho: baixe o arquivo novo e instale por cima.
+        <i class="bi bi-cone-striped"></i> <strong>Versão 1.0.7</strong>, ainda sem instalação em aparelho nem cliente em operação.
       </div>
 
       <div class="project-card mb-4">
         <div class="project-body p-4">
-          <div class="mb-3">
-            <span class="tech-badge">Android</span>
-            <span class="tech-badge">SQLite no aparelho</span>
-            <span class="tech-badge">Sem servidor obrigatório</span>
-            <span class="tech-badge">Licença MIT</span>
-            <span class="tech-badge">Pacote 1.0.7 publicado</span>
-          </div>
-
           <section class="mt-4" aria-labelledby="instalar">
-            <h2 class="h5" id="instalar"><i class="bi bi-download"></i> Baixar e instalar</h2>
-            <p>Tudo se faz pelo celular, sem cadastro e sem loja de aplicativos.</p>
-            <ol>
-              <li>Toque no link do arquivo: <a href="https://download.caracore.com.br/eco/caracore-eco-1.0.7.apk" target="_blank" rel="noopener">caracore-eco-1.0.7.apk</a> (3.473.304 bytes). Ele baixa direto da Central de Downloads.</li>
-              <li>Abra o arquivo baixado. O Android pode pedir para liberar a instalação para o navegador que você usou — libere só para ele.</li>
-              <li>Instale por cima da versão anterior. Não desinstale antes: a chave é a mesma desde a 1.0.0, então o histórico do aparelho fica.</li>
-              <li>Na primeira abertura, aceite as permissões de Bluetooth e de avisos. É o que a leitura usa.</li>
+            <h2 class="h5" id="instalar"><i class="bi bi-download"></i> Instalar</h2>
+            <ol class="mb-0">
+              <li>Baixe pelo <a href="https://download.caracore.com.br/download.html#eco" target="_blank" rel="noopener">cartão do Eco na Central</a>.</li>
+              <li>Instale por cima, sem desinstalar; atualizar é repetir isto.</li>
+              <li>Android 7.0 ou superior (medido na 1.0.5).</li>
             </ol>
-            <p>Funciona em <strong>Android 7.0 ou superior</strong>, medido na 1.0.5; o requisito não foi remedido para a 1.0.7.</p>
-            <p class="mb-0">Se quiser conferir o arquivo, a mesma pasta da Central tem o <code>SHA256SUMS.txt</code> (89 bytes). O resumo do pacote 1.0.7 é <code>eb1e3f91…fe9a5</code>.</p>
           </section>
 
-          <div class="alert alert-info" role="note">
-            <strong>GitHub só como referência técnica.</strong> A <a href="https://github.com/chmulato/caracore-eco/releases/tag/v1.0.7" target="_blank" rel="noopener">release v1.0.7</a> fica no repositório da oficina, com o mesmo pacote e a certidão do certificado; para instalar, use a Central. O aviso automático do app (<code>latest.json</code>) ainda está na 1.0.6 — por isso a atualização é manual.
-          </div>
-
-          <section class="mt-4" aria-labelledby="rotina">
-            <h2 class="h5" id="rotina">A rotina do dia</h2>
-            <ul class="feature-list">
-              <li><strong>Iniciar:</strong> o botão principal fica no topo direito da tela. Um toque começa a leitura.</li>
-              <li><strong>Pausar e retomar:</strong> o mesmo botão pausa quando a leitura está ativa e retoma de onde parou.</li>
-              <li><strong>Gráfico:</strong> alterne entre <strong>Dia</strong>, <strong>Semana</strong> e <strong>Mês</strong>. O período segue o calendário do aparelho.</li>
-              <li><strong>Ocupação agora:</strong> a tela mostra o que está ocupado neste momento, sem precisar de relatório.</li>
-              <li><strong>Faixa configurada:</strong> quando uma mesa ou área passa do limite do período, a tela avisa.</li>
-            </ul>
-          </section>
-
-          <section class="mt-4" aria-labelledby="fonte">
-            <h2 class="h5" id="fonte">Fonte, rádios e zeramento</h2>
-            <ul class="feature-list">
-              <li><strong>Bluetooth é o padrão.</strong> Ao trocar para Wi-Fi, o app pede confirmação antes de a mudança valer.</li>
-              <li><strong>Bluetooth desligado:</strong> se ele cair enquanto a rede está ativa, o gráfico ganha uma marca no trecho, para você saber que ali a leitura seguiu pela rede.</li>
-              <li><strong>Espera curta de rede:</strong> quando a rede falha, o app espera 6 segundos e confere de novo, até 5 conferidas, antes de seguir.</li>
-              <li><strong>Zerar contagem</strong> limpa só a sessão ativa. O histórico do aparelho não é apagado.</li>
-            </ul>
-          </section>
-
-          <section class="mt-4" aria-labelledby="conta">
-            <h2 class="h5" id="conta">O que o Eco conta</h2>
-            <p>O Eco acompanha <strong>objeto, não pessoa</strong>: mesa, comanda, cartão, pulseira ou credencial. O número na tela é tempo de ocupação por objeto — o app não diz quantas pessoas entraram.</p>
-            <p>O mesmo motor serve ao turno de restaurante e ao evento com público credenciado. O que muda é o cadastro:</p>
-            <div class="table-responsive">
-              <table class="table table-sm">
-                <thead><tr><th>No restaurante</th><th>No evento</th></tr></thead>
-                <tbody>
-                  <tr><td>Zona (salão, buffet, caixa)</td><td>Setor delimitado (pista, camarote, alimentação)</td></tr>
-                  <tr><td>Turno (almoço, jantar)</td><td>Janela do evento (portaria, show, saída)</td></tr>
-                  <tr><td>Mesa ou comanda</td><td>Pulseira, cartão ou credencial</td></tr>
-                  <tr><td>Capacidade de lugares</td><td>Densidade máxima do setor</td></tr>
-                </tbody>
-              </table>
-            </div>
-          </section>
-
-          <section class="mt-4" aria-labelledby="dados">
-            <h2 class="h5" id="dados">Dados e privacidade</h2>
-            <ul class="feature-list">
-              <li>Os dados ficam no aparelho da casa. Não há conta, cadastro de pessoa nem servidor de terceiros no meio do caminho.</li>
-              <li>A única ida de rede é conferir se há versão nova. Nenhuma leitura sai do aparelho.</li>
-              <li>O banco guarda 30 dias de leituras e 180 dias de amostras.</li>
-              <li>O gestor consulta e exporta no próprio aparelho, em CSV ou no arquivo do banco.</li>
-              <li>Quem é medido é quem tem a credencial da casa. Aparelho de terceiro fica fora.</li>
-            </ul>
-          </section>
-
-          <section class="mt-4" aria-labelledby="detalhe">
-            <h2 class="h5" id="detalhe"><i class="bi bi-code"></i> Detalhe técnico</h2>
-            <ul class="feature-list">
-              <li><strong>Oficina:</strong> <code>caracore-eco</code>, com a release <code>v1.0.7</code> no próprio repositório.</li>
-              <li><strong>Pacote:</strong> <code>br.com.caracore.eco</code>, com o banco <code>caracore_eco.db</code> no aparelho.</li>
-              <li><strong>Licença:</strong> MIT sobre o código; marca, mascote, arte e textos ficam reservados.</li>
-              <li><strong>Medido na 1.0.5, não refeito na 1.0.7:</strong> 15 permissões declaradas no app e o alinhamento do pacote. A assinatura da 1.0.7 confere com a mesma chave das versões anteriores.</li>
-            </ul>
-          </section>
-
-          <section class="mt-4" aria-labelledby="estado-eco">
-            <h2 class="h5" id="estado-eco">O que existe hoje</h2>
-            <div class="table-responsive">
-              <table class="table table-sm">
-                <thead><tr><th>Camada</th><th>Estado medido</th></tr></thead>
-                <tbody>
-                  <tr><td>Vitrine</td><td>No ar em <code>eco.caracore.com.br</code>, com o botão que baixa a 1.0.7 da Central de Downloads</td></tr>
-                  <tr><td>APK</td><td>Publicado — <code>caracore-eco-1.0.7.apk</code>, 3.473.304 bytes, impressão digital <code>eb1e3f91…fe9a5</code>, código 8 / 1.0.7. Anteriores, <strong>só nas releases do GitHub</strong>: 1.0.6 (3.417.188 bytes, <code>57a04d27…92c6b03</code>), 1.0.5 (3.413.956, <code>eda0e7db…28b4a46c</code>), 1.0.4 (3.411.536, <code>ddc487c0…6830b4c3</code>), 1.0.3 (3.388.829, <code>12608f4b…6f03c9f4</code>) e 1.0.1 (226.192, <code>9aded617…e930ddfa</code>). Retirada — 1.0.0 (225.956 bytes, <code>a81589fe…1183e650</code>), fora da oferta desde 06/12/2026 porque a abertura falhava no aparelho</td></tr>
-                  <tr><td>Certificado</td><td>Chave da casa, autoassinada, alias <code>caracore-eco</code>, impressão digital da chave <code>5d9d9d24…f411f51c</code> — o mesmo número nos sete pacotes (1.0.0 a 1.0.7), o que permite instalar por cima sem desinstalar. Trocar a chave obriga desinstalar o app e perde o banco do aparelho, por isso a custódia é do dono e fora do repositório</td></tr>
-                  <tr><td>Central de Downloads</td><td><code>download.caracore.com.br/eco/</code> serve <strong>só a versão atual</strong>: o pacote 1.0.7, o <code>SHA256SUMS.txt</code> (89 bytes) e a certidão <code>CERT-FINGERPRINT-1.0.7.txt</code>. As versões anteriores saíram da Central e continuam nas releases do GitHub, com o resumo de cada arquivo. O cartão do produto na loja é <a href="https://download.caracore.com.br/download.html#eco" target="_blank" rel="noopener">download.caracore.com.br/download.html#eco</a></td></tr>
-                  <tr><td>Etiqueta de release</td><td><code>v1.0.7</code>, com a release pública em 11/12/2026 e os três ativos: o pacote (3.473.304 bytes), o <code>SHA256SUMS.txt</code> (89 bytes) e a certidão da 1.0.7. É a release mais nova do Eco. Anteriores, com o pacote e a certidão anexados: <code>v1.0.6</code> (09/12/2026), <code>v1.0.5</code> (09/12/2026), <code>v1.0.4</code> (09/12/2026), <code>v1.0.3</code> (08/12/2026) e <code>v1.0.1</code> (30/11/2026). No histórico, <code>v1.0.0</code>: a etiqueta continua no repositório, os ativos deixam de ser oferecidos desde 06/12/2026</td></tr>
-                  <tr><td>Canal de atualização</td><td>O canal ainda anuncia a 1.0.6 (nota no topo da página). Por isso o app publicado não mostra aviso e não baixa nem instala versão nova sozinho: a atualização é manual, pela Central</td></tr>
-                  <tr><td>Preço</td><td>Nenhuma página nossa anuncia preço, plano ou assinatura do Eco</td></tr>
-                  <tr><td>Calendário</td><td>1.0.0 em 29/11/2026, 1.0.1 em 30/11/2026, 1.0.3 em 08/12/2026, 1.0.4, 1.0.5 e 1.0.6 em 09/12/2026 e 1.0.7 em 11/12/2026; a próxima versão tem lançamento previsto para 30/12/2026, ainda sem pacote publicado</td></tr>
-                </tbody>
-              </table>
-            </div>
-            <p class="mb-0">O Eco é satélite no <a href="ecosistema.html">portfólio</a>: tem vitrine e guia, e não desloca a fila dos quatro produtos do núcleo (PDV, CSO, Hub e Ink Agenda). A wiki não publica builds internos: o que depende de homologação aparece aqui como pendente.</p>
-          </section>
-
-          <section class="alert alert-warning mt-4 mb-0" aria-labelledby="o-que-nao-ha">
-            <h2 class="h5" id="o-que-nao-ha">O que não há hoje</h2>
-            <ul class="mb-0">
-              <li>O Eco não está em loja de aplicativos nem tem QR code: quem instala usa o arquivo da Central, fora das releases do GitHub, que guardam só as versões anteriores.</li>
-              <li>Não há homologação operacional: a 1.0.7 não foi instalada em aparelho nesta rodada e não há cliente em operação.</li>
-              <li>A leitura é feita pelo próprio aparelho; não há leitor de sensor físico, e aparelho de terceiro fica fora do escopo.</li>
-              <li>O aviso de versão nova dentro do app ainda não aparece, porque o canal ainda anuncia a 1.0.6; por isso a atualização é manual.</li>
-              <li>Não há resultado medido em campo, depoimento, preço, plano nem assinatura.</li>
-            </ul>
+          <section class="mt-4" aria-labelledby="o-que-nao-ha">
+            <h2 class="h5" id="o-que-nao-ha">Ainda não há</h2>
+            <p class="mb-0">Loja de aplicativos, QR code, sensor físico, aviso de versão no app ou preço.</p>
           </section>
 
           <div class="wiki-actions mt-4">
+            <a href="https://download.caracore.com.br/download.html#eco" class="btn-wiki" target="_blank" rel="noopener">
+              <i class="bi bi-download"></i> Baixar na Central
+            </a>
             <a href="https://eco.caracore.com.br/" class="btn-wiki" target="_blank" rel="noopener">
-              <i class="bi bi-shop"></i> Vitrine do Eco
+              <i class="bi bi-shop"></i> Vitrine
             </a>
-            <a href="https://download.caracore.com.br/eco/caracore-eco-1.0.7.apk" class="btn-wiki" target="_blank" rel="noopener">
-              <i class="bi bi-download"></i> Baixar a 1.0.7 na Central
-            </a>
-            <a href="https://caracore.com.br/publications/livros/tcc.html" class="btn-wiki" target="_blank" rel="noopener">
-              <i class="bi bi-journal-text"></i> Base teórica (TCC)
+            <a href="https://eco.caracore.com.br/tecnico.html" class="btn-wiki" target="_blank" rel="noopener">
+              <i class="bi bi-code"></i> Página técnica
             </a>
             <a href="status.html" class="btn-wiki">
               <i class="bi bi-clipboard-check"></i> Estado dos produtos
-            </a>
-            <a href="ecosistema.html" class="btn-wiki">
-              <i class="bi bi-globe2"></i> Mapa do ecossistema
             </a>
           </div>
         </div>
