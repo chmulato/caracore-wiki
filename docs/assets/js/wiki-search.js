@@ -124,13 +124,6 @@ function initWikiSearch() {
             category: 'projeto'
         },
         {
-            title: 'Área 51 (laboratório de segurança)',
-            description: 'Onde testamos padrões de acesso e autenticação antes de liberar no restante dos produtos',
-            url: 'projeto-area51.html',
-            tags: ['área 51', 'laboratorio', 'segurança', 'oauth', 'oidc', 'autenticação', 'google', 'microsoft', 'entra id'],
-            category: 'projeto'
-        },
-        {
             title: 'Circuito Ferradura',
             description: 'Produto educacional em evolução para lógica, ábaco romano e Python',
             url: 'projeto-python.html',
@@ -262,41 +255,6 @@ function initWikiSearch() {
             url: 'glossario.html',
             tags: ['glossário', 'termos', 'definições', 'referência', 'dicionário'],
             category: 'referência'
-        },
-        {
-            title: 'Componentes da entrega — Área 51',
-            description: 'Componentes fieis do pacote licenciado Área 51: scripts OIDC, operação Keycloak, testes e documentação.',
-            url: 'area51/componentes-entrega.html',
-            tags: ['area51', 'oidc', 'keycloak', 'scripts', 'entrega'],
-            category: 'projeto'
-        },
-        {
-            title: 'Fluxo OIDC de referência — Área 51',
-            description: 'Diagrama de referência: Authorization Code + PKCE para integrações OIDC do cliente licenciado — não modela a loja pública.',
-            url: 'area51/fluxo-oidc-referencia.html',
-            tags: ['area51', 'oidc', 'pkce', 'authorization code', 'diagrama'],
-            category: 'projeto'
-        },
-        {
-            title: 'Fronteiras e segurança — Área 51',
-            description: 'Fronteiras on-premises, variáveis de ambiente, controlos PKCE/JWT e pipeline de validação do produto Área 51.',
-            url: 'area51/fronteiras-seguranca.html',
-            tags: ['area51', 'segurança', 'jwt', 'pkce', 'on-premises'],
-            category: 'projeto'
-        },
-        {
-            title: 'O que é o Área 51',
-            description: 'Definição fiel do produto Área 51: titularidade, entrega licenciada, pacote baseline e serviços Cara Core.',
-            url: 'area51/o-que-e-area51.html',
-            tags: ['área 51', 'laboratório', 'licenciado', 'baseline', 'oidc'],
-            category: 'projeto'
-        },
-        {
-            title: 'O que recebe na entrega — Área 51',
-            description: 'Estrutura do pacote licenciado Área 51, exemplos de configuração, comandos de validação e referência de laboratório.',
-            url: 'area51/o-que-recebe-entrega.html',
-            tags: ['área 51', 'pacote', 'configuração', 'validação', 'laboratório'],
-            category: 'projeto'
         },
         {
             title: 'BioReator 4.0 — modelo e exemplo 1.1.1',
