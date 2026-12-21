@@ -27,10 +27,6 @@
     'cso.caracore.com.br',
     'cso-transp.caracore.com.br',
     'retro.caracore.com.br',
-    'oidc.caracore.com.br',
-    'circuito.caracore.com.br',
-    'ete.caracore.com.br',
-    'ru.caracore.com.br',
     'seed.caracore.com.br',
     'helianto.caracore.com.br',
     'mkt.caracore.com.br'

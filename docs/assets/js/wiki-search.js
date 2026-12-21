@@ -75,13 +75,6 @@ function initWikiSearch() {
             category: 'guia'
         },
         {
-            title: 'Minerador 4.0',
-            description: 'Simulador de ETE e hidrometalurgia para Ensino Médio e mineração. Terras raras, upgrade Ouro 4.0',
-            url: 'projeto-minerador.html',
-            tags: ['minerador', 'ete', 'efluentes', 'hidrometalurgia', 'terras raras', 'ensino médio', 'campo largo', 'simulador', 'ouro 4.0', 'streamlit', 'python'],
-            category: 'projeto'
-        },
-        {
             title: 'CaraCore Hub',
             description: 'Gestão logística interna de ponto de retirada (PUDO): recebimento, guarda por posição e retirada conferida. Canais desta edição: Mercado Livre, Shopee e Temu.',
             url: 'projeto-hub.html',
@@ -117,20 +110,6 @@ function initWikiSearch() {
             category: 'projeto'
         },
         {
-            title: 'Reino OIDC',
-            description: 'Projeto educacional sobre OAuth 2.1 e OpenID Connect com analogia de reino medieval',
-            url: 'projeto-reino.html',
-            tags: ['oauth', 'oidc', 'segurança', 'autenticação', 'educação', 'open source'],
-            category: 'projeto'
-        },
-        {
-            title: 'Circuito Ferradura',
-            description: 'Produto educacional em evolução para lógica, ábaco romano e Python',
-            url: 'projeto-python.html',
-            tags: ['python', 'treinamento', 'educação', 'estagiário', 'circuito', 'ferradura'],
-            category: 'projeto'
-        },
-        {
             title: 'CaraCore CSO',
             description: 'Gestão de Frotas no navegador e Gestão de Transportes no desktop — duas aplicações, uma solução. CSO não é rastreador GPS.',
             url: 'projeto-cso.html',
@@ -149,13 +128,6 @@ function initWikiSearch() {
             description: 'Bunker desktop offline-first (JavaFX + SQLite), lançamento 08/11/2028 — não substitui a Frotas Web',
             url: 'projeto-cso.html#transportes',
             tags: ['transportes', 'cso', 'desktop', 'javafx', 'sqlite', 'bunker', 'entregas', '2028'],
-            category: 'projeto'
-        },
-        {
-            title: 'BioReator 4.0',
-            description: 'Community 1.1.1 publicada em 13/10/2026. Premium em 18/06/2027, sem preço e sem PIX. Loja ru.caracore.com.br',
-            url: 'projeto-bioreator.html',
-            tags: ['ru', 'bioreator', 'bioinsumos', 'fermentacao', 'community', 'premium', 'javafx'],
             category: 'projeto'
         },
         {
@@ -255,34 +227,6 @@ function initWikiSearch() {
             url: 'glossario.html',
             tags: ['glossário', 'termos', 'definições', 'referência', 'dicionário'],
             category: 'referência'
-        },
-        {
-            title: 'BioReator 4.0 — modelo e exemplo 1.1.1',
-            description: 'Modelo, parâmetros, método numérico, critérios de término e trajetória de referência do BioReator 4.0 Community 1.1.1.',
-            url: 'bioreator-tecnico.html',
-            tags: ['bioreator', 'modelo', 'parâmetros', 'numérico', '1.1.1'],
-            category: 'projeto'
-        },
-        {
-            title: 'Downloads — Circuito Ferradura',
-            description: 'Baixe e avalie o Circuito Ferradura para Windows, macOS ou HTML offline.',
-            url: 'circuito/entregas.html',
-            tags: ['circuito', 'download', 'windows', 'macos', 'html offline'],
-            category: 'projeto'
-        },
-        {
-            title: 'Dúvidas rápidas — Circuito Ferradura',
-            description: 'Dúvidas rápidas e transparentes sobre download, uso pessoal, conversa com escolas e suporte do Circuito Ferradura.',
-            url: 'circuito/faq.html',
-            tags: ['circuito', 'dúvidas', 'suporte', 'escolas', 'gratuito'],
-            category: 'projeto'
-        },
-        {
-            title: 'Como funciona — Circuito Ferradura',
-            description: 'Conheça a proposta do Circuito Ferradura em linguagem simples e transparente.',
-            url: 'circuito/roteiro-pedagogico.html',
-            tags: ['circuito', 'lógica', 'ábaco', 'python', 'pedagogia'],
-            category: 'projeto'
         },
         {
             title: 'Como acessar o CaraCore Hub',

@@ -16,9 +16,7 @@
   /* Cores específicas dos projetos */
   --hub-color: #3498db;
   --seed-color: #27ae60;
-  --reino-color: #8b6ed3;
   --docs-color: #e74c3c;
-  --python-color: #3498db;
   --pdv-color: #667eea;
   --ink-color: #0066ff;
   --wiki-text: #2c3e50;
@@ -75,9 +73,7 @@
   /* Ajustes de cores dos projetos para tema escuro */
   --hub-color: #5dade2;
   --seed-color: #52c77a;
-  --reino-color: #a389d4;
   --docs-color: #ec7063;
-  --python-color: #5dade2;
   --ink-color: #3399ff;
 }
 
@@ -288,10 +284,6 @@ html:not([data-theme="dark"]) .fed-header > * {
   background: linear-gradient(135deg, #f7971e 0%, #ffd200 100%);
 }
 
-.project-header.reino {
-  background: linear-gradient(135deg, #8f6ed5 0%, #d084c9 100%);
-}
-
 .project-header.docs {
   background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
 }
@@ -306,10 +298,6 @@ html:not([data-theme="dark"]) .fed-header > * {
 
 .project-header.pdv-rust {
   background: linear-gradient(120deg, #0b3a66 0%, #14538e 55%, #c45c26 100%);
-}
-
-.project-header.ete {
-  background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%);
 }
 
 .project-header.ink {
@@ -713,16 +701,8 @@ html {
   background: linear-gradient(135deg, var(--seed-color) 0%, #229954 100%);
 }
 
-.project-header.reino {
-  background: linear-gradient(135deg, var(--reino-color) 0%, #764ba2 100%);
-}
-
 .project-header.docs {
   background: linear-gradient(135deg, var(--docs-color) 0%, #c0392b 100%);
-}
-
-.project-header.python {
-  background: linear-gradient(135deg, var(--python-color) 0%, #2980b9 100%);
 }
 
 .project-header.ink {
@@ -732,16 +712,13 @@ html {
 /* Badges específicos dos projetos */
 .badge-management { background-color: var(--hub-color); }
 .badge-template { background-color: var(--seed-color); }
-.badge-educational { background-color: var(--reino-color); }
 .badge-interactive { background-color: #9b59b6; }
 .badge-oauth { background-color: #e67e22; }
 .badge-oidc { background-color: #3498db; }
 .badge-security { background-color: #34495e; }
 .badge-saml { background-color: #e74c3c; }
 .badge-ldap { background-color: #27ae60; }
-.badge-course { background-color: var(--python-color); }
 .badge-practical { background-color: #e67e22; }
-.badge-python { background-color: #3776ab; }
 .badge-web { background-color: #9b59b6; }
 .badge-api { background-color: #27ae60; }
 .badge-private { background-color: #6c757d; }

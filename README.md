@@ -11,30 +11,26 @@ O Wiki da Cara Core Informática foi criado como um guia completo para **estagi�
 
 ### Objetivo Principal
 
-Fornecer explicações **claras e acessíveis** sobre o que a Cara Core entrega. Os **quatro produtos-chave** são **PDV** (caixa no computador da loja), **CSO** (gestão de frotas no ar + Transportes com alvo em 2028), **Hub** (encomendas de marketplace em ponto de retirada; GA Windows 06/Abr/2027) e **Ink Agenda** (agenda, clientes e financeiro de hora marcada; Desktop v2.2.1). O restante do portfólio (PDV Rust, Minerador, Reino OIDC, Seed, Circuito, RU/BioReator, Helianto, MKT, Gaspar e Eco) está documentado sem competir com esse núcleo. O Wiki está alinhado ao **mapa do ecossistema** (apelido interno: Eco Mundo — matriz → produtos → oficinas → lojas em [docs/ecosistema.html](docs/ecosistema.html)); o link **Mapa** está na navegação de 47 das 62 páginas publicadas.
+Fornecer explicações **claras e acessíveis** sobre o que a Cara Core entrega. Os **quatro produtos-chave** são **PDV** (caixa no computador da loja), **CSO** (gestão de frotas no ar + Transportes com alvo em 2028), **Hub** (encomendas de marketplace em ponto de retirada; GA Windows 06/Abr/2027) e **Ink Agenda** (agenda, clientes e financeiro de hora marcada; Desktop v2.2.1). O restante do portfólio (PDV Rust, Seed, Helianto, MKT, Gaspar e Eco) está documentado sem competir com esse núcleo. O Wiki está alinhado ao **mapa do ecossistema** (apelido interno: Eco Mundo — matriz → produtos → oficinas → lojas em [docs/ecosistema.html](docs/ecosistema.html)); o link **Mapa** está na navegação de 39 das 53 páginas publicadas.
 
 ## Projetos Documentados
 
 1. **CaraCore PDV Desktop (Java · Quarkus)** — Canal atual **v4.0.0**, lançada em 08/11/2026 para Windows 10/11 x64 (launcher no Edge, banco local, migração da linha 3.2.x no primeiro acesso); release publicada em 06/11/2026 com ZIP portátil assinado por duas chaves Ed25519 e SHA-256 publicado. A **v3.2.12-free** é a versão anterior multi-plataforma (Windows · Linux · macOS, venda no navegador), com manutenção encerrada em 08/11/2026 e pacotes ainda disponíveis. A **v4.0.0-candidata de 31/10/2026**, a **rc6** e a **rc5** ficam no histórico. SCA do pacote é OSV de 06/11/2026 (NVD não medido). Na v4.0.0, nem o Free nem o Premium emitem nota nem fazem PIX pelo sistema — o PIX é feito pela maquininha do banco, fora do PDV. PIX integrado (Mercado Pago) e NFC-e sob demanda (TecnoSpeed PlugNotas) são módulos do **Plano Pro na v4.1.0**, com meta em 24/03/2027; NF-e e NFS-e não estão no escopo planejado.
 2. **CaraCore PDV (Rust + Tauri 2)** — Linha desktop piloto Windows, instaladores pt-BR, release **v0.1.4**; download na loja pdv-rust.caracore.com.br (artefatos no GitHub, tag v0.1.4); coexiste com o PDV Desktop Java (não substitui)
 3. **Ink Agenda** — Gestão para tatuagem, odontologia e beleza; Desktop Windows e Linux **v2.2.1** (04/Nov/2026), metamórfico com três perfis, equipe com papéis e mensageria WhatsApp/Telegram; próxima atualização **Desktop 2.3.0, planejada para 29/01/2027**; PWA em roadmap (**não antes de 2028**; macOS, Android; sem DMG)
-4. **chmulatoETE Minerador 4.0** — Simulador ETE/hidrometalurgia para **Ensino Médio** e mineração (upgrade Ouro 4.0 R$ 29,90)
-5. **Reino OIDC** — Educação em OAuth 2.1 e OIDC
-6. **CaraCore Seed** — Aplicativo local complementar para gestão de clientes e licenças; piloto público gratuito sob MIT, sem convite. Pré-release candidata Windows x64 `0.1.5` para avaliação; `0.1.4` é a release estável anterior. Instalador unsigned, 216.466.586 bytes, SHA-256 `e449ca2cee74fda135ac098d2333fe674c2c476773a7d4adb60bc016a767db16`; homologação independente pendente, Linux fora desta etapa. API protegida, porta dinâmica, Swagger UI local sem CDN, heartbeat em UTC do servidor e migração V8 compatível com bancos 0.1.3/0.1.4. Cada produto mantém seu próprio aplicativo e banco.
-7. **Circuito Ferradura** — Produto educacional em evolução para lógica, ábaco romano e Python; uso pessoal gratuito e conversa institucional para escolas
-8. **Cara Core Hub** — Gestão logística interna para pontos de retirada (PUDOs), com encomendas de ML, Shopee e Temu; aplicação web 2.1 sobre Tomcat embutido no instalador; pré-release Windows **v2.1.0-rc1.10** para avaliação em hub.caracore.com.br (ZIP portátil, sem assinatura digital); produto Free, com suporte opcional e pagamento recorrente de R$ 79,90/mês a partir do GA do instalador Windows **06/Abr/2027**. Não é orquestrador interno nem Python/Flask.
-9. **Helianto Condominium** — Administração condominial com soberania de dados e motor financeiro auditável (loja helianto.caracore.com.br; lançamento 30/Dez/2029)
-10. **CaraCore CSO** — Duas aplicações, uma solução: Frotas Web disponível em cso.caracore.com.br, sem GPS hoje; Transportes Desktop + Virtual Tracker integrado em desenvolvimento, com alvo conjunto em **08/11/2028**, sujeito à prova móvel, capacidade e homologação. Não é terceiro produto. Frotas encaminhará conteúdo cifrado sem ler ou persistir trajetos; mapa, histórico e chave privada somente no desktop, sem fila offline. A loja cso-transp.caracore.com.br apresenta a proposta sem contratação antecipada. Planejamento: 10 sprints locais estimadas + 21 tarefas INT em 6 etapas (0/21); total de sprints a fechar em INT-03. Alinhamento: [hub CSO](docs/projeto-cso.html). Atualização local de copy não confirma deploy.
-11. **BioReator 4.0** — Estação de bioinsumos (loja ru.caracore.com.br; Community 1.1.1 publicada em 13/Out/2026; Premium em 18/Jun/2027, sem preço e sem PIX)
-12. **Cara Core MKT** — Vitrine gratuita e Sala Cara Core (mkt.caracore.com.br · tools.caracore.com.br/sala/); não vendemos
-13. **CaraCore Eco** — Mede quanto tempo cada mesa, comanda ou credencial fica ocupada; app **Android** com SQLite no aparelho, com o pacote **1.0.3 publicado em 08/12/2026** (casca React/Capacitor, `versionCode` 4), sucedendo a **1.0.1** de 30/11/2026 e a 1.0.0 de 29/11/2026 (retirada da oferta), baixável na Central de Downloads (download.caracore.com.br/eco/), vitrine em eco.caracore.com.br. O upgrade 1.0.1 → 1.0.3 preservou as 16 linhas do banco do aparelho e criou o `eco_cobertura.db` (esquema 3). O canal do gateway responde 200 com a 1.0.3 e a chave vai embutida no pacote, mas o aviso de novidade ainda não aparece — o canal serve manifesto plano, sem envelope assinado — e a instalação é manual. Ficha: [docs/projeto-eco.html](docs/projeto-eco.html). O nome do produto não se confunde com «Eco Mundo», o apelido interno do mapa do ecossistema.
-14. **Gaspar (mascote do PDV)** — Leva o recado do caixa ao celular da loja, no chip e no plano que a loja já tem, sem mensalidade por SMS; guia em [docs/gaspar/](docs/gaspar/) — cinco páginas: visão geral, instalação, SMS pelo celular, privacidade e BlackBox.
+4. **CaraCore Seed** — Aplicativo local complementar para gestão de clientes e licenças; piloto público gratuito sob MIT, sem convite. Pré-release candidata Windows x64 `0.1.5` para avaliação; `0.1.4` é a release estável anterior. Instalador unsigned, 216.466.586 bytes, SHA-256 `e449ca2cee74fda135ac098d2333fe674c2c476773a7d4adb60bc016a767db16`; homologação independente pendente, Linux fora desta etapa. API protegida, porta dinâmica, Swagger UI local sem CDN, heartbeat em UTC do servidor e migração V8 compatível com bancos 0.1.3/0.1.4. Cada produto mantém seu próprio aplicativo e banco.
+5. **Cara Core Hub** — Gestão logística interna para pontos de retirada (PUDOs), com encomendas de ML, Shopee e Temu; aplicação web 2.1 sobre Tomcat embutido no instalador; pré-release Windows **v2.1.0-rc1.10** para avaliação em hub.caracore.com.br (ZIP portátil, sem assinatura digital); produto Free, com suporte opcional e pagamento recorrente de R$ 79,90/mês a partir do GA do instalador Windows **06/Abr/2027**. Não é orquestrador interno nem Python/Flask.
+6. **Helianto Condominium** — Administração condominial com soberania de dados e motor financeiro auditável (loja helianto.caracore.com.br; lançamento 30/Dez/2029)
+7. **CaraCore CSO** — Duas aplicações, uma solução: Frotas Web disponível em cso.caracore.com.br, sem GPS hoje; Transportes Desktop + Virtual Tracker integrado em desenvolvimento, com alvo conjunto em **08/11/2028**, sujeito à prova móvel, capacidade e homologação. Não é terceiro produto. Frotas encaminhará conteúdo cifrado sem ler ou persistir trajetos; mapa, histórico e chave privada somente no desktop, sem fila offline. A loja cso-transp.caracore.com.br apresenta a proposta sem contratação antecipada. Planejamento: 10 sprints locais estimadas + 21 tarefas INT em 6 etapas (0/21); total de sprints a fechar em INT-03. Alinhamento: [hub CSO](docs/projeto-cso.html). Atualização local de copy não confirma deploy.
+8. **Cara Core MKT** — Vitrine gratuita e Sala Cara Core (mkt.caracore.com.br · tools.caracore.com.br/sala/); não vendemos
+9. **CaraCore Eco** — Mede quanto tempo cada mesa, comanda ou credencial fica ocupada; app **Android** com SQLite no aparelho, com o pacote **1.0.3 publicado em 08/12/2026** (casca React/Capacitor, `versionCode` 4), sucedendo a **1.0.1** de 30/11/2026 e a 1.0.0 de 29/11/2026 (retirada da oferta), baixável na Central de Downloads (download.caracore.com.br/eco/), vitrine em eco.caracore.com.br. O upgrade 1.0.1 → 1.0.3 preservou as 16 linhas do banco do aparelho e criou o `eco_cobertura.db` (esquema 3). O canal do gateway responde 200 com a 1.0.3 e a chave vai embutida no pacote, mas o aviso de novidade ainda não aparece — o canal serve manifesto plano, sem envelope assinado — e a instalação é manual. Ficha: [docs/projeto-eco.html](docs/projeto-eco.html). O nome do produto não se confunde com «Eco Mundo», o apelido interno do mapa do ecossistema.
+10. **Gaspar (mascote do PDV)** — Leva o recado do caixa ao celular da loja, no chip e no plano que a loja já tem, sem mensalidade por SMS; guia em [docs/gaspar/](docs/gaspar/) — cinco páginas: visão geral, instalação, SMS pelo celular, privacidade e BlackBox.
 
 ## Design Responsivo
 
 Os pontos de ruptura estão em `docs/assets/css/wiki-responsive.css` (com reforços em `wiki.css`):
 
-- **Desktop** — a partir de 1025 px: grades de 3 e 4 colunas (`:365`, `:373`) e a barra de navegação presa ao topo ao rolar (`wiki.css:113`)
+- **Desktop** — a partir de 1025 px: grades de 3 e 4 colunas (`:365`, `:373`) e a barra de navegação presa ao topo ao rolar (`wiki.css:109`)
 - **Tablet** — 768 a 1024 px: margens menores e navegação compacta (`:174`, `:235`)
 - **Celular** — até 767 px: coluna única e menu fechado no botão de navegação (`wiki.js:52`)
 - **Celular pequeno** — até 480 px (`:760`) e até 360 px (`:801`), com as laterais do conteúdo caindo para 12 px e 8 px
@@ -65,8 +61,8 @@ caracore-wiki/
 │   ├── ecosistema.html         # o mapa do ecossistema (apelido interno: Eco Mundo)
 │   ├── status.html             # estado publicado de cada produto
 │   ├── glossario.html
-│   ├── projeto-*.html          # 14 fichas de produto (uma por projeto)
-│   ├── pdv/ (16) · hub/ (10) · gaspar/ (5) · circuito/ (3) · politica/ (1)
+│   ├── projeto-*.html          # 9 fichas de produto (uma por projeto)
+│   ├── pdv/ (16) · hub/ (10) · gaspar/ (5) · politica/ (1)
 │   ├── sitemap.xml · robots.txt · CNAME
 │   └── assets/
 │       ├── css/ · js/ · vendor/ · fonts/ · img/ · pdv/
@@ -75,7 +71,7 @@ caracore-wiki/
 └── tmp/                        # notas de trabalho
 ```
 
-São **62 páginas publicadas**: 27 na raiz de `docs/` e 35 nas cinco seções. Não há CDN externa — Bootstrap, ícones e fontes vêm de `docs/assets/vendor/` e `docs/assets/fonts/`.
+São **53 páginas publicadas**: 21 na raiz de `docs/` e 32 nas quatro seções. Não há CDN externa — Bootstrap, ícones e fontes vêm de `docs/assets/vendor/` e `docs/assets/fonts/`.
 
 ## Migração (histórico)
 
@@ -93,23 +89,21 @@ Cada produto tem um gradiente próprio, definido em `docs/assets/css/wiki.css` e
 
 - **CaraCore Hub**: Gradiente azul-verde (`#43cea2` → `#185a9d`)
 - **CaraCore Seed**: Gradiente laranja-amarelo (`#f7971e` → `#ffd200`)
-- **Reino OIDC**: Gradiente roxo-rosa (`#8f6ed5` → `#d084c9`)
 - **Documentação**: Gradiente azul-roxo (`#667eea` → `#764ba2`)
-- **Circuito Ferradura**: Gradiente verde (`#2E8B57` → `#228B22`)
 
 ### Seções Especiais
 
-- **Leigos**: bloco de fundo claro com a explicação simples (`.leigos-section`, `wiki.css:364`)
-- **Estagiários**: bloco de fundo próprio com a orientação técnica (`.estagiario-section`, `wiki.css:372`)
+- **Leigos**: bloco de fundo claro com a explicação simples (`.leigos-section`, `wiki.css:352`)
+- **Estagiários**: bloco de fundo próprio com a orientação técnica (`.estagiario-section`, `wiki.css:360`)
 - **Alertas**: os três blocos aparecem em 6 páginas; nas demais o texto corre corrido
-- **Níveis de dificuldade**: iniciante, intermediário e avançado aparecem como **texto** em 4 páginas (`contribuindo.html`, `tecnologias.html`, `projeto-hub.html`, `circuito/roteiro-pedagogico.html`) — não há um sistema de cores por nível
+- **Níveis de dificuldade**: iniciante, intermediário e avançado aparecem como **texto** em 3 páginas (`contribuindo.html`, `tecnologias.html`, `projeto-hub.html`) — não há um sistema de cores por nível
 
 ## Funcionalidades JavaScript
 
 - **Navegação ativa** — destaca a página atual no menu (`wiki.js:24`)
 - **Busca interna** — `assets/js/wiki-search.js` filtra o conteúdo a partir de um índice local de páginas e seções
 - **Filtro e recolhimento das fichas** — a lista de projetos filtra por texto e mostra mais itens sob demanda (`wiki.js:267`)
-- **Rolagem suave para âncoras** — `scroll-behavior: smooth` em `wiki.css:677`; com `prefers-reduced-motion: reduce` volta a ser imediata (`wiki-responsive.css:733`, `:742`)
+- **Rolagem suave para âncoras** — `scroll-behavior: smooth` em `wiki.css:665`; com `prefers-reduced-motion: reduce` volta a ser imediata (`wiki-responsive.css:733`, `:742`)
 - **Tema claro e escuro** — escolha guardada em `localStorage` (`theme-toggle.js:24`, `:58`)
 - **Menu responsivo** — colapsa em celular (`wiki.js:52`)
 - **Fade-in** — só nos resultados da busca (`wiki-search.js:708`), não em todos os cards
