@@ -33,8 +33,8 @@ alwaysApply: true
 
 ## Relação com a matriz e lojas
 - **Matriz:** portfólio em `https://www.caracore.com.br/portfolio.html#{âncora}` (nunca wiki/portfolio). Sem `/delivery/`.
-- **Lojas:** manuais de botão e download em `pdv.` / `pdv-rust.` / `hub.` / `cso-transp.`.
-- **CSO:** aplicação Frotas `https://cso.caracore.com.br/` (sem GPS hoje) · vitrine `https://cso-transp.caracore.com.br/` (Transportes + VT integrado em desenvolvimento).
+- **Lojas:** manuais de botão e download em `pdv.` / `pdv-rust.` / `hub.` / `courier..`.
+- **CSO:** aplicação Frotas `https://cso.caracore.com.br/` (sem GPS hoje) · vitrine `https://courier.caracore.com.br/` (Courier + VT integrado em desenvolvimento).
 - **Índice:** caracore-site/docs/ECOSYSTEM_MEMORIA.md
 
 ## CaraCore PDV — Java web local e Rust desktop

@@ -111,9 +111,9 @@ function initWikiSearch() {
         },
         {
             title: 'CaraCore CSO',
-            description: 'Gestão de Frotas no navegador e Gestão de Transportes no desktop — duas aplicações, uma solução. CSO não é rastreador GPS.',
+            description: 'Gestão de Frotas no navegador e CSO Courier no computador da empresa — duas aplicações, uma solução. CSO não é rastreador GPS.',
             url: 'projeto-cso.html',
-            tags: ['cso', 'frotas', 'transportes', 'quarkus', 'frota', 'veículos', 'logística', 'javafx', 'lgpd', 'pix', 'planilha'],
+            tags: ['cso', 'frotas', 'transportes', 'courier', 'quarkus', 'frota', 'veículos', 'logística', 'javafx', 'lgpd', 'pix', 'planilha'],
             category: 'projeto'
         },
         {
@@ -124,10 +124,10 @@ function initWikiSearch() {
             category: 'projeto'
         },
         {
-            title: 'Gestão de Transportes (CSO)',
-            description: 'Bunker desktop offline-first (JavaFX + SQLite), lançamento 08/11/2028 — não substitui a Frotas Web',
+            title: 'CSO Courier (CaraCore CSO)',
+            description: 'Bunker desktop offline-first (JavaFX + SQLite): 1.0.2 publicada em 23/12/2026 só para Windows; Virtual Tracker integrado com alvo 08/11/2028 — não substitui a Frotas Web',
             url: 'projeto-cso.html#transportes',
-            tags: ['transportes', 'cso', 'desktop', 'javafx', 'sqlite', 'bunker', 'entregas', '2028'],
+            tags: ['transportes', 'courier', 'cso', 'desktop', 'javafx', 'sqlite', 'bunker', 'entregas', '2028'],
             category: 'projeto'
         },
         {
