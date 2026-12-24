@@ -34,9 +34,9 @@ function initWikiSearch() {
         },
         {
             title: 'Ink Agenda',
-            description: 'Aplicativo para tatuagem, odontologia e beleza com agenda, clientes, financeiro, equipe com papéis e mensageria no desktop — v2.2.1 publicada',
+            description: 'Aplicativo para tatuagem, odontologia e beleza com agenda, clientes, financeiro, equipe com papéis e mensageria no desktop — v2.3.0 publicada em 24/12/2026',
             url: 'projeto-ink.html',
-            tags: ['ink agenda', 'tatuagem', 'odontologia', 'beleza', 'estúdio', 'agenda', 'financeiro', 'clientes', 'equipe', 'mensageria', 'javafx', 'sqlite', 'offline', 'windows', 'linux', 'v2.2.1'],
+            tags: ['ink agenda', 'tatuagem', 'odontologia', 'beleza', 'estúdio', 'agenda', 'financeiro', 'clientes', 'equipe', 'mensageria', 'javafx', 'sqlite', 'offline', 'windows', 'linux', 'v2.3.0'],
             category: 'projeto'
         },
         {

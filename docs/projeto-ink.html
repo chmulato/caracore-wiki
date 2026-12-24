@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ink Agenda | Wiki Cara Core</title>
-  <meta name="description" content="Ink Agenda 2.2.1 disponível para Windows e Linux (sem assinatura digital), com três perfis, equipe com papéis e mensageria WhatsApp/Telegram. PWA não antes de 2028. Java 25 + SQLite.">
+  <meta name="description" content="Ink Agenda 2.3.0, publicada em 24/12/2026, disponível para Windows e Linux (sem assinatura digital), com três perfis, equipe com papéis, agendamento por profissional e mensageria WhatsApp/Telegram. PWA não antes de 2028. Java 25 + SQLite.">
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
   <link rel="stylesheet" href="assets/css/wiki.css">
@@ -14,7 +14,7 @@
   <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
     <!-- Meta tags Open Graph -->
     <meta property="og:title" content="Ink Agenda | Wiki Cara Core">
-    <meta property="og:description" content="Ink Agenda 2.2.1 disponível para Windows e Linux (sem assinatura digital), com três perfis, equipe com papéis e mensageria WhatsApp/Telegram. PWA não antes de 2028. Java 25 + SQLite.">
+    <meta property="og:description" content="Ink Agenda 2.3.0, publicada em 24/12/2026, disponível para Windows e Linux (sem assinatura digital), com três perfis, equipe com papéis, agendamento por profissional e mensageria WhatsApp/Telegram. PWA não antes de 2028. Java 25 + SQLite.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://wiki.caracore.com.br/projeto-ink.html">
     <meta property="og:image" content="https://wiki.caracore.com.br/assets/img/og-wiki-1200x630.png">
@@ -30,7 +30,7 @@
       "@id": "https://wiki.caracore.com.br/projeto-ink.html#webpage",
       "name": "Ink Agenda",
       "url": "https://wiki.caracore.com.br/projeto-ink.html",
-      "description": "Ink Agenda 2.2.1 disponível para Windows e Linux (sem assinatura digital), com três perfis, equipe com papéis e mensageria WhatsApp/Telegram. PWA não antes de 2028. Java 25 + SQLite.",
+      "description": "Ink Agenda 2.3.0, publicada em 24/12/2026, disponível para Windows e Linux (sem assinatura digital), com três perfis, equipe com papéis, agendamento por profissional e mensageria WhatsApp/Telegram. PWA não antes de 2028. Java 25 + SQLite.",
       "inLanguage": "pt-BR",
       "isPartOf": {
         "@type": "WebSite",
@@ -82,7 +82,7 @@
     <div class="wiki-content wiki-home">
       <div class="wiki-header">
         <h1><i class="bi bi-calendar-check"></i> Ink Agenda</h1>
-        <p class="wiki-lede">Gestão para estúdios de tatuagem, consultórios odontológicos e espaços de beleza. Desktop Windows e Linux <strong>v2.2.1</strong> (Latest), sem assinatura digital: um executável, três perfis e equipe com papéis. A próxima atualização é o <strong>Desktop 2.3.0, planejado para 29/01/2027</strong>. <strong>PWA não antes de 2028</strong> (macOS, Android e tablet — sem DMG nativo). Downloads na loja; documentação neste portal.</p>
+        <p class="wiki-lede">Gestão para estúdios de tatuagem, consultórios odontológicos e espaços de beleza. Desktop Windows e Linux <strong>v2.3.0</strong> (Latest), publicada em <strong>24/12/2026</strong>, sem assinatura digital: um executável, três perfis, equipe com papéis e agendamento por profissional. A <strong>v2.2.1</strong> (04/11/2026) fica como versão anterior, com os pacotes nas tags. <strong>PWA não antes de 2028</strong> (macOS, Android e tablet — sem DMG nativo). Downloads na loja; documentação neste portal.</p>
       </div>
       <div class="project-card mb-4">
         <div class="project-body p-4">
@@ -95,17 +95,17 @@
             <span class="tech-badge">3 perfis: Tatuagem, Odontologia e Beleza</span>
             <span class="tech-badge">Equipe com papéis (V26)</span>
             <span class="tech-badge">Mensageria WhatsApp/Telegram</span>
-            <span class="tech-badge">v2.2.1</span>
+            <span class="tech-badge">v2.3.0</span>
             <span class="tech-badge">Licença proprietária</span>
           </div>
           <div class="alert alert-info" role="note">
             Código-fonte privado. Vitrine e downloads (Windows e Linux): <a href="https://ink.caracore.com.br/" target="_blank" rel="noopener">ink.caracore.com.br</a>. Esta página substitui a antiga wiki da loja.
           </div>
           <div class="alert alert-warning" role="note">
-            A v2.2.1 é a versão atual, sem assinatura digital. Faça backup dos dados antes de atualizar. Quem está na 2.1.0 ou na 2.2.0 precisa baixar a 2.2.1 uma vez pela loja: o botão de atualização dessas versões continuava quebrado.
+            A v2.3.0 é a versão atual, publicada em 24/12/2026, sem assinatura digital. Faça backup dos dados antes de atualizar: as bases de 2.0.1 a 2.2.x migram o esquema V26 → V30 na primeira abertura. Quem está na 2.1.0 ou na 2.2.0 precisa baixar a 2.3.0 uma vez pela loja — o botão de atualização dessas versões continuava quebrado, corrigido na 2.2.1 e mantido na 2.3.0.
             </div>
             <div class="alert alert-secondary" role="note">
-            <strong>v2.2.1 — publicada em 04/11/2026.</strong> Corrige o botão <strong>«Baixar e abrir instalador»</strong>: a URL do GitHub responde com redirecionamento (HTTP 302) e o aplicativo aceitava apenas resposta direta. A versão segue até cinco saltos, valida cada destino por HTTPS e domínio oficial e mantém a conferência do SHA-256 do manifesto assinado antes de abrir o instalador. Atualiza o Jackson de 3.1.1 para 3.1.7. Nenhuma migração nova: a base permanece na V26.
+            <strong>v2.2.1 — publicada em 04/11/2026 (versão anterior).</strong> Corrige o botão <strong>«Baixar e abrir instalador»</strong>: a URL do GitHub responde com redirecionamento (HTTP 302) e o aplicativo aceitava apenas resposta direta. A versão segue até cinco saltos, valida cada destino por HTTPS e domínio oficial e mantém a conferência do SHA-256 do manifesto assinado antes de abrir o instalador. Atualiza o Jackson de 3.1.1 para 3.1.7. Nenhuma migração nova: a base permanece na V26.
           </div>
           <div class="alert alert-secondary" role="note">
             <strong>v2.2.0 — publicada em 04/11/2026.</strong> A instalação deixa de ter uma única credencial: além do responsável (administrador), a equipe entra com celular e senha próprios, com áreas e valores limitados por perfil — <strong>Agenda</strong> e <strong>Financeiro</strong>. Na aba Usuário, o perfil autorizado configura WhatsApp ou Telegram: o Ink abre o aplicativo com o texto pronto e <strong>quem envia é o operador</strong>. O layout atende tablet e desktop a partir de 768×520. A tabela <code>app_users</code> nasce na migração <strong>V26</strong>, com senha em PBKDF2; a credencial do responsável continua fora do banco.
@@ -126,7 +126,7 @@
                 </tbody>
               </table>
             </div>
-            <p>O título da janela acompanha o perfil (<code>Ink Agenda 2.2.1 — Estúdio</code>, <code>— Consultório</code> ou <code>— Espaço</code>). Catálogos financeiros já personalizados não são alterados; as sugestões por nicho só nascem em catálogo vazio.</p>
+            <p>O título da janela acompanha o perfil (<code>Ink Agenda 2.3.0 — Estúdio</code>, <code>— Consultório</code> ou <code>— Espaço</code>). Catálogos financeiros já personalizados não são alterados; as sugestões por nicho só nascem em catálogo vazio.</p>
           </section>
           <section class="mt-4" id="equipe">
             <h2 class="h5"><i class="bi bi-people"></i> Equipe com papéis separados</h2>
@@ -173,23 +173,23 @@
           </div>
           <section class="mt-4" id="primeiros-passos">
             <h2 class="h5"><i class="bi bi-door-open"></i> Primeiros passos no desktop</h2>
-            <p>Versão atual: <strong>v2.2.1</strong>. Próxima atualização: <strong>Desktop 2.3.0 em 29/01/2027</strong>, com o profissional em cada agendamento e a presença separando atendido, falta e cancelado. Windows: setup e ZIP portátil; Linux: pacote <code>.deb</code>. macOS e Android: <a href="https://ink.caracore.com.br/pwa.html" target="_blank" rel="noopener">PWA em roadmap (não antes de 2028)</a> (sem DMG). Downloads e SHA256 na <a href="https://ink.caracore.com.br/download.html" target="_blank" rel="noopener">loja</a>. Guia: <a href="https://ink.caracore.com.br/artifacts/instalacao-windows.html" target="_blank" rel="noopener">Instalação Windows</a>. Login: <a href="https://ink.caracore.com.br/primeiro-acesso.html" target="_blank" rel="noopener">Primeiro acesso</a>.</p>
+            <p>Versão atual: <strong>v2.3.0</strong>, publicada em <strong>24/12/2026</strong>, com o profissional em cada agendamento e a presença separando atendido, falta e cancelado; a <strong>v2.2.1</strong> (04/11/2026) fica como versão anterior. Registro: esta linha anunciava o Desktop 2.3.0 para 29/01/2027. Windows: setup e ZIP portátil; Linux: pacote <code>.deb</code>. macOS e Android: <a href="https://ink.caracore.com.br/pwa.html" target="_blank" rel="noopener">PWA em roadmap (não antes de 2028)</a> (sem DMG). Downloads e SHA256 na <a href="https://ink.caracore.com.br/download.html" target="_blank" rel="noopener">loja</a>. Guia: <a href="https://ink.caracore.com.br/artifacts/instalacao-windows.html" target="_blank" rel="noopener">Instalação Windows</a>. Login: <a href="https://ink.caracore.com.br/primeiro-acesso.html" target="_blank" rel="noopener">Primeiro acesso</a>.</p>
             <p>Isto <strong>não é</strong> o PDV Cara Core. Não use <code>admin</code>/<code>admin</code> nem <code>admin</code>/<code>admin123</code>. O Ink Agenda <strong>não traz usuário de fábrica</strong>.</p>
             <ol>
-              <li>Baixe <code>AgendaInk-2.2.1-windows-setup.exe</code> ou <code>AgendaInk-2.2.1-windows.zip</code>. Runtime Java 25 embutido — sem JDK. No Linux, instale <code>agenda-ink-2.2.1-linux.deb</code> com <code>sudo apt install ./agenda-ink-2.2.1-linux.deb</code>.</li>
+              <li>Baixe <code>AgendaInk-2.3.0-windows-setup.exe</code> ou <code>AgendaInk-2.3.0-windows.zip</code>. Runtime Java 25 embutido — sem JDK. No Linux, instale <code>agenda-ink-2.3.0-linux.deb</code> com <code>sudo apt install ./agenda-ink-2.3.0-linux.deb</code>.</li>
               <li>Instale ou extraia e abra <code>AgendaInk.exe</code>. Um aviso diz “Seus dados ficam só neste computador”.</li>
               <li>A primeira tela é o <strong>Passo 1 de 3 — Identificação</strong>: escolha o perfil (Tatuagem, Odontologia ou Beleza), que aplica a skin na hora, e informe o celular do responsável; clique em <strong>Continuar</strong>. Tudo ocorre neste dispositivo — sem conta na nuvem.</li>
               <li><strong>Passo 2 de 3 — Senha e recuperação local:</strong> perfil (Proprietário, Tatuador Sr ou Tatuador Jr), senha (mínimo 8 caracteres), frase de recuperação (mínimo 10 caracteres) e, recomendado, 8 códigos de emergência (anote; o app mostra uma vez). Clique em <strong>Concluir configuração</strong>.</li>
               <li><strong>Passo 3:</strong> o login aparece só agora. Entre com o mesmo celular e a senha criada.</li>
             </ol>
-            <p><strong>Atualização:</strong> quem está na 2.1.0 ou na 2.2.0 encontra o botão «Baixar e abrir instalador» quebrado nessas versões — baixe a 2.2.1 pela loja uma vez. Da 2.2.1 em diante a atualização volta a funcionar pelo próprio app, sempre com o SHA-256 do manifesto assinado conferido.</p>
+            <p><strong>Atualização:</strong> quem está na 2.1.0 ou na 2.2.0 encontra o botão «Baixar e abrir instalador» quebrado nessas versões — baixe a 2.3.0 pela loja uma vez. Da 2.2.1 em diante a atualização volta a funcionar pelo próprio app, sempre com o SHA-256 do manifesto assinado conferido.</p>
             <p>Dados: <code>%LOCALAPPDATA%\CaraCore\AgendaInk\agenda.db</code>; backup automático em <code>backups\</code>; registro técnico em <code>logs\</code>. Reinstalar o app não apaga essa pasta.</p>
             <p><strong>Esqueci minha senha:</strong> sem recuperação remota (sem SMS/e-mail). No login, “Esqueci minha senha” gera um código de 6 dígitos só neste computador, válido por 15 minutos, com a frase de recuperação ou um código de emergência. Sem frase nem código: restaurar um backup ou apagar a pasta de dados.</p>
             <p>Depois de entrar: 1 cliente · 1 agendamento · 1 receita ou despesa · 1 backup com senha em Config → Backup do estúdio. Para trabalhar com equipe, cadastre as pessoas em <strong>Config → Usuários e perfis</strong> (somente administrador). Manual completo na <a href="https://ink.caracore.com.br/manual.html" target="_blank" rel="noopener">loja</a>.</p>
           </section>
           <section class="mt-4" id="pwa">
             <h2 class="h5"><i class="bi bi-phone"></i> PWA — não antes de 2028</h2>
-            <p>macOS fica sem instalador nativo; no Linux, a linha 2.x publica o pacote <code>.deb</code>. O canal abrangente é o PWA (mesmo backend da v2): macOS, Linux, Android e tablet. <strong>Não antes de 2028</strong>, depois do Hub. Até lá, o Desktop v2.2.1 (Windows e Linux) é a versão atual. A 3.0 substitui o Desktop só depois de existir a importação dos dados. Página da loja: <a href="https://ink.caracore.com.br/pwa.html" target="_blank" rel="noopener">ink.caracore.com.br/pwa.html</a>.</p>
+            <p>macOS fica sem instalador nativo; no Linux, a linha 2.x publica o pacote <code>.deb</code>. O canal abrangente é o PWA (mesmo backend da v2): macOS, Linux, Android e tablet. <strong>Não antes de 2028</strong>, depois do Hub. Até lá, o Desktop v2.3.0 (Windows e Linux), publicado em 24/12/2026, é a versão atual. A 3.0 substitui o Desktop só depois de existir a importação dos dados. Página da loja: <a href="https://ink.caracore.com.br/pwa.html" target="_blank" rel="noopener">ink.caracore.com.br/pwa.html</a>.</p>
           </section>
           <section class="mt-4" id="operacao">
             <h2 class="h5"><i class="bi bi-clipboard-check"></i> Operação no estúdio</h2>

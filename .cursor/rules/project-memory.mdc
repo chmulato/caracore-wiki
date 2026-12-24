@@ -19,7 +19,7 @@ alwaysApply: true
 
 - **PDV:** a **v4.0.0 foi lançada em 08/11/2026** (release publicada em 06/11/2026, assinada com duas chaves Ed25519) e é a versão indicada para operar no Windows 10/11 x64; a **3.2.12-free** passa a ser a **versão anterior**, última da linha 3.2.x, com manutenção encerrada em 08/11/2026 e pacotes ainda disponíveis. Não chamar a 3.2.12 de corretiva nem a v4 de pré-lançamento.
 - **Hub:** pré-release `v2.1.0-rc1.10` publicada em 07/11/2026; a `rc1.8` (31/10) permanece no histórico e a `rc1.7` (27/10) foi reprovada pela QA da rodada 5 (N1/N2 bloqueantes). O aceite formal de produto da rc1.10 segue pendente; o GA Windows segue 06/04/2027 e não é homologado.
-- **Ink Agenda:** Desktop `v2.2.1` desde 04/11/2026 (Windows e Linux, unsigned); a próxima entrega é o **Desktop 2.3.0, planejado para 29/01/2027** (Onda 1 fechada tecnicamente em 08/11/2026, prints e homologação de release pendentes). A PWA fica depois do Hub, **não antes de 2028**.
+- **Ink Agenda:** Desktop `v2.3.0` publicado em 24/12/2026 (Windows e Linux, unsigned), com agendamento por profissional, escopo do estúdio, telas de usuários por perfil e dossiê `.inkbak` com senha; bases 2.0.1–2.2.x migram V26 → V30; a `v2.2.1` (04/11/2026) é a versão anterior. Falta a homologação visual das telas novas — não anunciar como homologado. A PWA fica depois do Hub, **não antes de 2028**.
 - **Copiar com honestidade:** o que não tem `arquivo:linha`, teste ou run não é fato; estado antes do adjetivo; bloqueado/não medido ≠ aprovado; nunca "0 CVE" (no PDV o SCA é OSV, NVD não medido).
 
 ## Repositório e papel
