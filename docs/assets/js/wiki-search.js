@@ -124,7 +124,7 @@ function initWikiSearch() {
             category: 'projeto'
         },
         {
-            title: 'CSO Courier (CaraCore CSO)',
+            title: 'CSO Gestão de Transportes (CSO Courier)',
             description: 'Bunker desktop offline-first (JavaFX + SQLite): 1.0.2 publicada em 23/12/2026 só para Windows; Virtual Tracker integrado com alvo 08/11/2028 — não substitui a Frotas Web',
             url: 'projeto-cso.html#transportes',
             tags: ['transportes', 'courier', 'cso', 'desktop', 'javafx', 'sqlite', 'bunker', 'entregas', '2028'],
