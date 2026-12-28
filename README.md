@@ -11,7 +11,7 @@ O Wiki da Cara Core Informática foi criado como um guia completo para **estagi�
 
 ### Objetivo Principal
 
-Fornecer explicações **claras e acessíveis** sobre o que a Cara Core entrega. Os **quatro produtos-chave** são **PDV** (caixa no computador da loja), **CSO** (gestão de frotas no ar + CSO Courier, com o Virtual Tracker integrado alvo em 2028), **Hub** (encomendas de marketplace em ponto de retirada; GA Windows 06/Abr/2027) e **Ink Agenda** (agenda, clientes e financeiro de hora marcada; Desktop v2.3.0, publicado em 24/12/2026). O restante do portfólio (PDV Rust, Seed, Helianto, MKT, Gaspar e Eco) está documentado sem competir com esse núcleo. O Wiki está alinhado ao **mapa do ecossistema** (apelido interno: Eco Mundo — matriz → produtos → oficinas → lojas em [docs/ecosistema.html](docs/ecosistema.html)); o link **Mapa** está na navegação de 39 das 53 páginas publicadas.
+Fornecer explicações **claras e acessíveis** sobre o que a Cara Core entrega. Os **quatro produtos-chave** são **PDV** (caixa no computador da loja), **CSO** (gestão de frotas no ar + CSO Courier, com o Virtual Tracker integrado alvo em 2028), **Hub** (encomendas de marketplace em ponto de retirada; GA Windows 06/Abr/2027) e **Ink Agenda** (agenda, clientes e financeiro de hora marcada; Desktop v2.3.0, publicado em 24/12/2026). O restante do portfólio (PDV Rust, Seed, Helianto, MKT, Gaspar e Eco) está documentado sem competir com esse núcleo. O Wiki está alinhado ao **mapa do ecossistema** (apelido interno: Eco Mundo — matriz → produtos → oficinas → lojas em [docs/ecosistema.html](docs/ecosistema.html)); o link **Mapa** está na navegação de 43 das 53 páginas publicadas.
 
 ## Projetos Documentados
 
@@ -24,7 +24,7 @@ Fornecer explicações **claras e acessíveis** sobre o que a Cara Core entrega.
 7. **CaraCore CSO** — Duas aplicações, uma solução: Frotas Web disponível em cso.caracore.com.br, sem GPS hoje; CSO Courier — o componente do computador, publicado na 1.0.2 em 23/12/2026, só Windows — e o Virtual Tracker integrado, em desenvolvimento, com alvo conjunto em **08/11/2028**, sujeito à prova móvel, capacidade e homologação. Não é terceiro produto. Frotas encaminhará conteúdo cifrado sem ler ou persistir trajetos; mapa, histórico e chave privada somente no desktop, sem fila offline. A vitrine courier.caracore.com.br apresenta a proposta sem contratação antecipada; o CSO Frotas é contratado à parte, de 3 a 50 veículos conforme o plano. Planejamento: 10 sprints locais estimadas + 21 tarefas INT em 6 etapas (0/21); total de sprints a fechar em INT-03. Alinhamento: [hub CSO](docs/projeto-cso.html). Atualização local de copy não confirma deploy.
 8. **Cara Core MKT** — Vitrine gratuita e Sala Cara Core (mkt.caracore.com.br · tools.caracore.com.br/sala/); não vendemos
 9. **CaraCore Eco** — Mede quanto tempo cada mesa, comanda ou credencial fica ocupada; app **Android** com SQLite no aparelho, com o pacote **1.0.3 publicado em 08/12/2026** (casca React/Capacitor, `versionCode` 4), sucedendo a **1.0.1** de 30/11/2026 e a 1.0.0 de 29/11/2026 (retirada da oferta), baixável na Central de Downloads (download.caracore.com.br/eco/), vitrine em eco.caracore.com.br. O upgrade 1.0.1 → 1.0.3 preservou as 16 linhas do banco do aparelho e criou o `eco_cobertura.db` (esquema 3). O canal do gateway responde 200 com a 1.0.3 e a chave vai embutida no pacote, mas o aviso de novidade ainda não aparece — o canal serve manifesto plano, sem envelope assinado — e a instalação é manual. Ficha: [docs/projeto-eco.html](docs/projeto-eco.html). O nome do produto não se confunde com «Eco Mundo», o apelido interno do mapa do ecossistema.
-10. **Gaspar (mascote do PDV)** — Leva o recado do caixa ao celular da loja, no chip e no plano que a loja já tem, sem mensalidade por SMS; guia em [docs/gaspar/](docs/gaspar/) — cinco páginas: visão geral, instalação, SMS pelo celular, privacidade e BlackBox.
+10. **Gaspar (mascote do PDV) e Gasparzinho (app do celular)** — Leva o recado do caixa ao celular da loja, no chip e no plano que a loja já tem, sem mensalidade por SMS. São dois programas com download separado: o **Gaspar do computador** está na **1.7.4** (Windows e Linux) e o **Gasparzinho do celular** na **1.8** — release `android-v1.8` publicada em 28/12/2026 (`versionCode` 10), feita sobre a base 1.7.4 como ponte para quem ainda não migrou. As três pernas da linha: a **1.8** compatível com o Gaspar 1.7.4 (par medido em bancada em 28/12/2026; o par já provado em aparelho continua o **1.7 × 1.7.4**), o **2.0** publicado em 13/12/2026 no repositório do Gaspar (`android-v2.0`) e o pacote conjunto **Mascotes 2.0**, que segue em banho-maria, sem data de lançamento. A 1.8 está validada por máquina e a homologação humana está planejada para a janela **02/01–03/01/2027**. Fonte do app do celular: [github.com/chmulato/caracore-gasparzinho](https://github.com/chmulato/caracore-gasparzinho); guia em [docs/gaspar/](docs/gaspar/) — cinco páginas: visão geral, instalação, SMS pelo celular, privacidade e BlackBox.
 
 ## Design Responsivo
 
@@ -42,7 +42,7 @@ Os pontos de ruptura estão em `docs/assets/css/wiki-responsive.css` (com refor�
 - **CSS3** — variáveis próprias e camadas em `docs/assets/css/` (`wiki.css`, `wiki-responsive.css` e um arquivo por produto)
 - **JavaScript** — vanilla, em `docs/assets/js/` (`wiki.js`, `wiki-search.js`, `theme-toggle.js`, `analytics.js`, `wiki-mermaid.js`)
 - **Bootstrap 5.3.3** — `docs/assets/vendor/bootstrap/`, sem CDN externa
-- **Bootstrap Icons** — `docs/assets/vendor/bootstrap-icons/`, usado em 53 das 69 páginas; **Font Awesome** subsetado aparece só em 4
+- **Bootstrap Icons** — `docs/assets/vendor/bootstrap-icons/`, usado em 39 das 53 páginas; **Font Awesome** subsetado aparece só em 4
 - **Inter** — self-hosted em `docs/assets/fonts/` (`inter-latin.woff2` e `inter-latin-ext.woff2`)
 - **Tailwind** — só o CSS compilado em `docs/assets/vendor/tailwind.css`, carregado por 4 páginas
 
@@ -107,7 +107,7 @@ Cada produto tem um gradiente próprio, definido em `docs/assets/css/wiki.css` e
 - **Tema claro e escuro** — escolha guardada em `localStorage` (`theme-toggle.js:24`, `:58`)
 - **Menu responsivo** — colapsa em celular (`wiki.js:52`)
 - **Fade-in** — só nos resultados da busca (`wiki-search.js:708`), não em todos os cards
-- **Imagens com `loading="lazy"`** — em 3 páginas, não no portal inteiro
+- **Imagens com `loading="lazy"`** — em 1 página (`docs/pdv/parceiros.html`), não no portal inteiro
 - **Analytics sob consentimento** — o Google Analytics só carrega depois do aceite gravado em `cc-ga-consent` (`analytics.js:12`)
 
 ## Público-Alvo
