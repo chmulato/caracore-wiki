@@ -41,9 +41,9 @@ function initWikiSearch() {
         },
         {
             title: 'Gaspar — mascote e aviso por SMS',
-            description: 'Mascote oficial da Cara Core no computador da loja e envio de aviso de venda por SMS pelo chip do celular pareado — versão publicada 1.7.0 com aplicativo Android 1.2',
+            description: 'Mascote oficial da Cara Core no computador da loja e envio de aviso de venda por SMS pelo chip do celular pareado — versão publicada 1.7.6 com aplicativo Android 1.8',
             url: 'gaspar/index.html',
-            tags: ['gaspar', 'mascote', 'sms', 'celular', 'aviso', 'pdv', 'gratuito', '1.7.0'],
+            tags: ['gaspar', 'mascote', 'sms', 'celular', 'aviso', 'pdv', 'gratuito', '1.7.6'],
             category: 'projeto'
         },
         {
